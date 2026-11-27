@@ -1,24 +1,110 @@
 'use strict';
-const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),country=params.get('country')||'KE',url=params.get('url')||'';
-const back=new URL('../',location.href),backParams=new URLSearchParams(params.get('back')||'');
-for(const key of ['country','source','start','end','mode','country-source','place','downloaded'])if(backParams.has(key))back.searchParams.set(key,backParams.get(key));
-back.searchParams.set('country',country);$('back').href=back.href;
-function safeURL(value){try{const parsed=new URL(value);return ['http:','https:'].includes(parsed.protocol)&&!parsed.username&&!parsed.password?parsed.href:null;}catch{return null;}}
-async function load(){
- $('status').hidden=false;$('status').textContent='Loading saved text…';$('retry').hidden=true;
- try{
-  if(!['KE','CI','RP'].includes(country)||!safeURL(url))throw Error('Choose an article from the audit results.');
-  const query=new URLSearchParams({country,url}),response=await fetch(window.AUDIT_CONFIG.api+'/downloaded-article?'+query);
-  if(!response.ok){let detail;try{detail=(await response.json()).detail;}catch{}throw Error(detail||'The downloaded article could not be opened.');}
-  const data=await response.json();
-  $('outlet').textContent=data.outlet;$('quality').textContent=data.status==='partial'?'Partial text':'Full text';
-  $('collected').textContent=data.collected_at?'Collected '+new Date(data.collected_at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'';
-  $('title').textContent=data.title||'Article from '+data.outlet;document.title=$('title').textContent+' · China news audit';
-  const original=safeURL(data.url);$('original').hidden=!original;if(original)$('original').href=original;
-  $('partial-note').hidden=data.status!=='partial';
-  // Stored publisher content is always text; scripts and markup never execute.
-  const paragraphs=data.text.split(/\n\s*\n/);$('text').replaceChildren(...paragraphs.map(text=>{const p=document.createElement('p');p.textContent=text;return p;}));
-  $('article').hidden=false;$('status').hidden=true;
- }catch(e){$('status').textContent=e.message;$('retry').hidden=false;}
+const $ = id => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+const chinaDaily = params.get('layer') === 'china-daily';
+const country = params.get('country') || 'KE';
+const url = params.get('url') || '';
+const backParams = new URLSearchParams(params.get('back') || '');
+const back = new URL(chinaDaily ? '../china-daily/' : '../', location.href);
+
+if (chinaDaily) {
+  if (/^(?:[1-9]|1\d|2[0-5])$/.test(backParams.get('topic') || '')) {
+    back.searchParams.set('topic', backParams.get('topic'));
+  }
+  $('article-kind').textContent = 'CHINA DAILY TOPIC REVIEW';
+  $('back').textContent = '← Back to topics';
+} else {
+  for (const key of ['country', 'source', 'start', 'end', 'mode', 'country-source', 'place', 'downloaded']) {
+    if (backParams.has(key)) back.searchParams.set(key, backParams.get(key));
+  }
+  back.searchParams.set('country', country);
 }
-$('retry').onclick=load;load();
+$('back').href = back.href;
+
+function safeURL(value) {
+  try {
+    const parsed = new URL(value);
+    return ['http:', 'https:'].includes(parsed.protocol) && !parsed.username && !parsed.password ? parsed.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function dateLabel(value) {
+  return new Date(value).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+}
+
+async function loadChinaDailyReference() {
+  const response = await fetch('../china-daily/articles.json');
+  if (!response.ok) throw Error('The China Daily review could not be loaded.');
+  const catalog = await response.json();
+  const topic = catalog.topics.find(item => item.articles.some(article => article.id === params.get('id')));
+  if (!topic) throw Error('Choose an article from the China Daily topic review.');
+  const article = topic.articles.find(item => item.id === params.get('id'));
+  const original = safeURL(article.url);
+  if (!original) throw Error('The article source link is unavailable.');
+
+  $('outlet').textContent = catalog.publication;
+  $('quality').hidden = true;
+  $('collected').textContent = 'Published ' + dateLabel(article.date + 'T00:00:00Z');
+  $('title').textContent = article.title;
+  document.title = article.title + ' · China Daily topic review';
+  $('original').href = original;
+  $('original').textContent = 'Read article on ProQuest ↗';
+  const topicLink = document.createElement('a');
+  const topicURL = new URL('../china-daily/', location.href);
+  topicURL.searchParams.set('topic', topic.id);
+  topicLink.href = topicURL.href;
+  topicLink.textContent = 'Topic ' + topic.id + ' · ' + topic.label;
+  $('topic-reference').replaceChildren(topicLink);
+  $('topic-reference').hidden = false;
+  $('text').classList.add('reference-text');
+  $('text').textContent = 'Open the source article to review this provisional topic label. ProQuest may require institutional sign-in.';
+}
+
+async function loadDownloadedArticle() {
+  if (!['KE', 'CI', 'RP'].includes(country) || !safeURL(url)) {
+    throw Error('Choose an article from the audit results.');
+  }
+  const query = new URLSearchParams({country, url});
+  const response = await fetch(window.AUDIT_CONFIG.api + '/downloaded-article?' + query);
+  if (!response.ok) {
+    let detail;
+    try { detail = (await response.json()).detail; } catch {}
+    throw Error(detail || 'The downloaded article could not be opened.');
+  }
+  const data = await response.json();
+  $('outlet').textContent = data.outlet;
+  $('quality').textContent = data.status === 'partial' ? 'Partial text' : 'Full text';
+  $('collected').textContent = data.collected_at ? 'Collected ' + dateLabel(data.collected_at) : '';
+  $('title').textContent = data.title || 'Article from ' + data.outlet;
+  document.title = $('title').textContent + ' · China news audit';
+  const original = safeURL(data.url);
+  $('original').hidden = !original;
+  if (original) $('original').href = original;
+  $('partial-note').hidden = data.status !== 'partial';
+  // Stored publisher content is always text; scripts and markup never execute.
+  $('text').replaceChildren(...data.text.split(/\n\s*\n/).map(text => {
+    const paragraph = document.createElement('p');
+    paragraph.textContent = text;
+    return paragraph;
+  }));
+}
+
+async function load() {
+  $('status').hidden = false;
+  $('status').textContent = chinaDaily ? 'Loading article reference…' : 'Loading saved text…';
+  $('retry').hidden = true;
+  try {
+    if (chinaDaily) await loadChinaDailyReference();
+    else await loadDownloadedArticle();
+    $('article').hidden = false;
+    $('status').hidden = true;
+  } catch (error) {
+    $('status').textContent = error.message;
+    $('retry').hidden = false;
+  }
+}
+
+$('retry').onclick = load;
+load();

@@ -1,0 +1,459 @@
+{
+  "publication": "China Daily",
+  "years": [
+    2015,
+    2025
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "label": "Macroeconomics and fiscal policy",
+      "articles": [
+        {
+          "id": "2859288390",
+          "title": "Easing steps to offset slump in real estate",
+          "date": "2023-09-01",
+          "url": "https://www.proquest.com/docview/2859288390"
+        },
+        {
+          "id": "3078073482",
+          "title": "CPI heralds modest price rises in H2",
+          "date": "2024-07-11",
+          "url": "https://www.proquest.com/docview/3078073482"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "International cooperation and BRI",
+      "articles": [
+        {
+          "id": "2712063773",
+          "title": "China, AU pledge to enhance relations",
+          "date": "2022-09-10",
+          "url": "https://www.proquest.com/docview/2712063773"
+        },
+        {
+          "id": "3231703649",
+          "title": "Xi, Mauritanian president exchange greetings on ties",
+          "date": "2025-07-21",
+          "url": "https://www.proquest.com/docview/3231703649"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Commodity and agricultural markets",
+      "articles": [
+        {
+          "id": "2097152118",
+          "title": "Alternatives abound as US soybean price rises",
+          "date": "2018-08-31",
+          "url": "https://www.proquest.com/docview/2097152118"
+        },
+        {
+          "id": "2592605450",
+          "title": "Experts: Shale oil discovery in Shandong will boost output",
+          "date": "2021-11-04",
+          "url": "https://www.proquest.com/docview/2592605450"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Aerospace and aviation",
+      "articles": [
+        {
+          "id": "2467219747",
+          "title": "Lunar orbiter prepares for rendezvous",
+          "date": "2020-12-05",
+          "url": "https://www.proquest.com/docview/2467219747"
+        },
+        {
+          "id": "2665878107",
+          "title": "New cargo spacecraft being built",
+          "date": "2022-05-19",
+          "url": "https://www.proquest.com/docview/2665878107"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Party-state institutions and Hong Kong",
+      "articles": [
+        {
+          "id": "2418853198",
+          "title": "Xi calls for stronger CPC in the new era",
+          "date": "2020-07-01",
+          "url": "https://www.proquest.com/docview/2418853198"
+        },
+        {
+          "id": "2787333658",
+          "title": "Decision to set up new HK, Macao work office receives wide support",
+          "date": "2023-03-17",
+          "url": "https://www.proquest.com/docview/2787333658"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Personal commentary and conversational language",
+      "articles": [
+        {
+          "id": "1914907412",
+          "title": "What photographing 100 naked men taught me",
+          "date": "2017-07-01",
+          "url": "https://www.proquest.com/docview/1914907412"
+        },
+        {
+          "id": "1985973300",
+          "title": "How to judge others (and yourself) less",
+          "date": "2018-01-10",
+          "url": "https://www.proquest.com/docview/1985973300"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Health and infectious disease",
+      "articles": [
+        {
+          "id": "2461652097",
+          "title": "Notice to limit blood from virus patients",
+          "date": "2020-11-19",
+          "url": "https://www.proquest.com/docview/2461652097"
+        },
+        {
+          "id": "2651367716",
+          "title": "Unvaccinated elderly in greater peril from virus",
+          "date": "2022-04-18",
+          "url": "https://www.proquest.com/docview/2651367716"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Food, restaurants and pets",
+      "articles": [
+        {
+          "id": "2330473110",
+          "title": "Two dishes",
+          "date": "2019-12-26",
+          "url": "https://www.proquest.com/docview/2330473110"
+        },
+        {
+          "id": "2407656853",
+          "title": "SUMMERTIME AND THE COOKIN' IS EASY",
+          "date": "2020-05-30",
+          "url": "https://www.proquest.com/docview/2407656853"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Climate, energy and pollution",
+      "articles": [
+        {
+          "id": "2470743417",
+          "title": "Methane gas in coal mines to be utilized",
+          "date": "2020-12-18",
+          "url": "https://www.proquest.com/docview/2470743417"
+        },
+        {
+          "id": "2508678583",
+          "title": "Need to balance use of coal and renewables",
+          "date": "2021-04-06",
+          "url": "https://www.proquest.com/docview/2508678583"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "label": "Taiwan, maritime disputes and sovereignty",
+      "articles": [
+        {
+          "id": "3110031856",
+          "title": "Manila's latest provocation 'risky, futile'",
+          "date": "2024-09-27",
+          "url": "https://www.proquest.com/docview/3110031856"
+        },
+        {
+          "id": "3276406928",
+          "title": "Japan PM's remarks on Taiwan send severely wrong signal",
+          "date": "2025-11-29",
+          "url": "https://www.proquest.com/docview/3276406928"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Finance, banking and state-owned firms",
+      "articles": [
+        {
+          "id": "2329918248",
+          "title": "Trading in stock index options starts",
+          "date": "2019-12-24",
+          "url": "https://www.proquest.com/docview/2329918248"
+        },
+        {
+          "id": "1734893518",
+          "title": "Further moves to promote NEEQ",
+          "date": "2015-11-21",
+          "url": "https://www.proquest.com/docview/1734893518"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "label": "Education and students",
+      "articles": [
+        {
+          "id": "2915134888",
+          "title": "College students overwhelmingly opting for postgraduate studies",
+          "date": "2024-01-17",
+          "url": "https://www.proquest.com/docview/2915134888"
+        },
+        {
+          "id": "2528523444",
+          "title": "Schools must take lead on students' workload",
+          "date": "2021-05-19",
+          "url": "https://www.proquest.com/docview/2528523444"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "label": "Cities and transport infrastructure",
+      "articles": [
+        {
+          "id": "2117229927",
+          "title": "Third route to link Nanjing, Shanghai",
+          "date": "2018-10-10",
+          "url": "https://www.proquest.com/docview/2117229927"
+        },
+        {
+          "id": "1719536760",
+          "title": "New high-speed train station to be built with sea view",
+          "date": "2015-10-08",
+          "url": "https://www.proquest.com/docview/1719536760"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "label": "Conservation, biodiversity and regional life",
+      "articles": [
+        {
+          "id": "2423631027",
+          "title": "In search of greener pastures",
+          "date": "2020-07-15",
+          "url": "https://www.proquest.com/docview/2423631027"
+        },
+        {
+          "id": "2730396803",
+          "title": "Regreening grasslands raises Horqin's banner",
+          "date": "2022-11-01",
+          "url": "https://www.proquest.com/docview/2730396803"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Tourism, travel and expos",
+      "articles": [
+        {
+          "id": "2770773619",
+          "title": "Trips abroad take off for holiday",
+          "date": "2023-01-31",
+          "url": "https://www.proquest.com/docview/2770773619"
+        },
+        {
+          "id": "3040758621",
+          "title": "Number of foreign visits increases over threefold",
+          "date": "2024-04-19",
+          "url": "https://www.proquest.com/docview/3040758621"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "label": "Archaeology, museums and heritage",
+      "articles": [
+        {
+          "id": "3119784814",
+          "title": "Excavation unearths 5,000-year-old royal tomb amid capital speculation",
+          "date": "2024-10-24",
+          "url": "https://www.proquest.com/docview/3119784814"
+        },
+        {
+          "id": "2760000509",
+          "title": "New findings unveiled at Lingjiatan relics site",
+          "date": "2023-01-03",
+          "url": "https://www.proquest.com/docview/2760000509"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "label": "Crime and justice",
+      "articles": [
+        {
+          "id": "2019905041",
+          "title": "Lawyers' associations targeting malpractice",
+          "date": "2018-03-31",
+          "url": "https://www.proquest.com/docview/2019905041"
+        },
+        {
+          "id": "2327586205",
+          "title": "Yunnan high court upholds gang leader's 25-year sentence",
+          "date": "2019-12-18",
+          "url": "https://www.proquest.com/docview/2327586205"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "label": "Professional sports",
+      "articles": [
+        {
+          "id": "2914916302",
+          "title": "Vinicius hat trick secures 13th Super Cup for Madrid",
+          "date": "2024-01-16",
+          "url": "https://www.proquest.com/docview/2914916302"
+        },
+        {
+          "id": "3184798042",
+          "title": "Celtics, Thunder keep streaks alive, as Lakers shoot down Rockets",
+          "date": "2025-04-02",
+          "url": "https://www.proquest.com/docview/3184798042"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "label": "Automotive industry",
+      "articles": [
+        {
+          "id": "2252882680",
+          "title": "Sales soar in June as Audi bucks current market performance",
+          "date": "2019-07-08",
+          "url": "https://www.proquest.com/docview/2252882680"
+        },
+        {
+          "id": "2029917299",
+          "title": "Early start gives carmaker a leading role in innovating electrified segment",
+          "date": "2018-04-25",
+          "url": "https://www.proquest.com/docview/2029917299"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "label": "Middle East conflict",
+      "articles": [
+        {
+          "id": "3110031954",
+          "title": "Isr ael rejects proposal for cease-fire with Hezbollah",
+          "date": "2024-09-27",
+          "url": "https://www.proquest.com/docview/3110031954"
+        },
+        {
+          "id": "3186395157",
+          "title": "Senior Hamas official killed in Israeli strike in Lebanon",
+          "date": "2025-04-05",
+          "url": "https://www.proquest.com/docview/3186395157"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "label": "Trade and geopolitical commentary",
+      "articles": [
+        {
+          "id": "1925335619",
+          "title": "Tillerson's rational overture",
+          "date": "2017-08-03",
+          "url": "https://www.proquest.com/docview/1925335619"
+        },
+        {
+          "id": "2124616368",
+          "title": "Poison pill terms will kill fair trade",
+          "date": "2018-10-25",
+          "url": "https://www.proquest.com/docview/2124616368"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "label": "Arts and performance",
+      "articles": [
+        {
+          "id": "2568058113",
+          "title": "Ballet company to have another tilt at old favorite",
+          "date": "2021-09-02",
+          "url": "https://www.proquest.com/docview/2568058113"
+        },
+        {
+          "id": "2704094190",
+          "title": "Pomp, youth and tradition to the fore",
+          "date": "2022-08-20",
+          "url": "https://www.proquest.com/docview/2704094190"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "label": "Olympics and competitive sport",
+      "articles": [
+        {
+          "id": "2875581036",
+          "title": "Chinese athletes ready to shine at Asian Para Games",
+          "date": "2023-10-12",
+          "url": "https://www.proquest.com/docview/2875581036"
+        },
+        {
+          "id": "1698914893",
+          "title": "Chinese athletes set to break new ice",
+          "date": "2015-07-27",
+          "url": "https://www.proquest.com/docview/1698914893"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "label": "Technology, manufacturing and innovation",
+      "articles": [
+        {
+          "id": "2634628871",
+          "title": "Upgrade manufacturing sector to become an industrial leader",
+          "date": "2022-03-02",
+          "url": "https://www.proquest.com/docview/2634628871"
+        },
+        {
+          "id": "3232515434",
+          "title": "AI advances spur growth of internet",
+          "date": "2025-07-24",
+          "url": "https://www.proquest.com/docview/3232515434"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "label": "Western electoral politics",
+      "articles": [
+        {
+          "id": "2185937966",
+          "title": "UK's Labour Party could back another referendum on Brexit",
+          "date": "2019-02-27",
+          "url": "https://www.proquest.com/docview/2185937966"
+        },
+        {
+          "id": "2726561012",
+          "title": "Truss resigns as British PM",
+          "date": "2022-10-21",
+          "url": "https://www.proquest.com/docview/2726561012"
+        }
+      ]
+    }
+  ]
+}
