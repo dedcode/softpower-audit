@@ -35,7 +35,7 @@ function dateLabel(value) {
 }
 
 async function loadChinaDailyReference() {
-  const response = await fetch('../china-daily/articles.json');
+  const response = await fetch('../china-daily/articles.json?v=3');
   if (!response.ok) throw Error('The China Daily review could not be loaded.');
   const catalog = await response.json();
   const topic = catalog.topics.find(item => item.articles.some(article => article.id === params.get('id')));
@@ -50,8 +50,7 @@ async function loadChinaDailyReference() {
   $('title').textContent = article.title;
   document.title = article.title + ' · China Daily topic review';
   $('original').href = original;
-  const proquest = new URL(original).hostname.endsWith('.proquest.com');
-  $('original').textContent = proquest ? 'Read article on ProQuest ↗' : 'Read on China Daily ↗';
+  $('original').textContent = 'Read on China Daily ↗';
   const topicLink = document.createElement('a');
   const topicURL = new URL('../china-daily/', location.href);
   topicURL.searchParams.set('topic', topic.id);
@@ -60,8 +59,8 @@ async function loadChinaDailyReference() {
   $('topic-reference').replaceChildren(topicLink);
   $('topic-reference').hidden = false;
   $('text').classList.add('reference-text');
-  $('text').textContent = proquest
-    ? 'A public China Daily link has not been verified for this article. The ProQuest copy may require institutional sign-in.'
+  $('text').textContent = article.selection_method === 'topic_fit'
+    ? 'Selected for topic fit: this public replacement illustrates the provisional topic and has not been ranked by the model. Read the original article on China Daily to assess its fit.'
     : 'Read the original China Daily article to review this provisional topic label.';
 }
 

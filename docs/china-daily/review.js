@@ -36,9 +36,14 @@ function renderTopics() {
       source.href = article.url;
       source.target = '_blank';
       source.rel = 'noopener noreferrer';
-      source.textContent = new URL(article.url).hostname.endsWith('.proquest.com')
-        ? 'ProQuest · sign-in ↗' : 'Read on China Daily ↗';
+      source.textContent = 'Read on China Daily ↗';
       card.append(date, title, source);
+      if (article.selection_method === 'topic_fit') {
+        const selection = document.createElement('p');
+        selection.className = 'selection-note';
+        selection.textContent = 'Selected for topic fit';
+        card.append(selection);
+      }
       articles.append(card);
     }
     section.append(heading, articles);
@@ -60,7 +65,7 @@ async function load() {
   statusElement.textContent = 'Loading topics…';
   retry.hidden = true;
   try {
-    const response = await fetch('articles.json');
+    const response = await fetch('articles.json?v=3');
     if (!response.ok) throw Error('The China Daily topics could not be loaded.');
     catalog = await response.json();
     filter.replaceChildren(new Option('All topics', ''), ...catalog.topics.map(topic => new Option(topic.id + '. ' + topic.label, topic.id)));
