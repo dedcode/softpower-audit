@@ -1,0 +1,16 @@
+{
+  "name": "china-daily-word-calendar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild index.jsx --bundle --minify --format=esm --target=es2020 --define:process.env.NODE_ENV=\"\\\"production\\\"\" --legal-comments=linked --outfile=../../docs/china-daily/word-calendar.js && node licenses.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-activity-calendar": "3.2.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

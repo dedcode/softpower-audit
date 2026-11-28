@@ -70,8 +70,35 @@ async function loadChinaDailyReference() {
   help.textContent = 'A topic is a probability distribution over words. Inspect those probabilities below, starting with this article’s leading topic. Word probabilities define the topic across all articles; the article’s topic weights show how much of each topic the model assigns to this article.';
   const wordsHeading = document.createElement('h2');
   wordsHeading.textContent = 'Keywords for review topic ' + topic.id;
-  modelDetails.replaceChildren(modelHeading, help, ChinaDailyTopics.mixture(catalog, article, topic, true), wordsHeading, ChinaDailyTopics.keywords(topic));
+  const disclosure = document.createElement('details');
+  disclosure.className = 'model-details-disclosure';
+  const summary = document.createElement('summary');
+  summary.textContent = 'Explore topic weights and topic-level word distributions';
+  disclosure.append(summary, modelHeading, help, ChinaDailyTopics.mixture(catalog, article, topic, false), wordsHeading, ChinaDailyTopics.keywords(topic));
+  modelDetails.replaceChildren(disclosure);
   modelDetails.hidden = false;
+  // Keep the article and its public source link usable if the optional chart fails.
+  void loadWordCalendar(catalog, article);
+}
+
+async function loadWordCalendar(catalog, article) {
+  const container = $('article-word-calendar');
+  container.hidden = false;
+  container.textContent = 'Loading article word probabilities…';
+  try {
+    const {mountWordCalendar} = await import('../china-daily/word-calendar.js?v=1');
+    await mountWordCalendar(container, catalog, article);
+  } catch (error) {
+    const message = document.createElement('p');
+    message.className = 'word-calendar-error';
+    message.textContent = 'The word calendar could not be loaded. You can still read the article and inspect its topics below.';
+    const retry = document.createElement('button');
+    retry.className = 'secondary';
+    retry.textContent = 'Retry word calendar';
+    retry.onclick = () => loadWordCalendar(catalog, article);
+    container.replaceChildren(message, retry);
+    console.error('Article word calendar:', error);
+  }
 }
 
 async function loadDownloadedArticle() {

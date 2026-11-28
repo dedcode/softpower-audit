@@ -1,0 +1,25 @@
+.article-word-calendar {margin: 30px 0 24px;}
+.article-word-calendar h2 {font-size: 20px; margin-bottom: 10px;}
+.word-calendar-intro, .word-calendar-coverage {font-size: 13px; color: var(--muted); line-height: 1.65; max-width: 620px;}
+.word-calendar-panel {width: fit-content; max-width: 100%; padding: 16px 12px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; margin: 18px 0 10px;}
+.word-calendar-panel .react-activity-calendar {max-width: 100%;}
+.word-calendar-panel [data-word] {cursor: pointer;}
+.word-calendar-panel [data-word]:hover {stroke: var(--ink); stroke-width: 1px;}
+.word-calendar-layout-note {font-size: 10px; color: var(--muted); margin: 12px 0 0;}
+.word-calendar-selection {font-size: 12px; color: var(--muted); max-width: 620px; min-height: 38px; line-height: 1.6; margin: 0 0 12px;}
+.word-calendar-coverage strong {color: var(--ink); font-weight: 600;}
+.word-calendar-method, .word-calendar-values {font-size: 12px; line-height: 1.7; margin: 12px 0;}
+.word-calendar-method summary, .word-calendar-values summary, .model-details-disclosure > summary {cursor: pointer; color: var(--teal); font-weight: 600;}
+.word-calendar-method p {color: var(--muted); margin: 12px 0; max-width: 640px;}
+.word-calendar-method code {font-size: 11px; white-space: normal; overflow-wrap: anywhere;}
+.word-calendar-table-scroll {overflow: auto; max-height: 320px; margin-top: 14px; border: 1px solid var(--line); border-radius: 6px; background: #fff;}
+.word-calendar-table-scroll:focus-visible {outline: 3px solid #67b6ae; outline-offset: 3px;}
+.word-calendar-table-scroll table {border-collapse: collapse; width: 100%; font-size: 12px;}
+.word-calendar-table-scroll th, .word-calendar-table-scroll td {text-align: left; border-bottom: 1px solid var(--line); padding: 8px 10px; vertical-align: top;}
+.word-calendar-table-scroll thead th {position: sticky; top: 0; background: #edf4ee;}
+.word-calendar-table-scroll tbody th {font-weight: 500;}
+.word-calendar-table-scroll td:nth-child(2) {font-variant-numeric: tabular-nums; white-space: nowrap;}
+.model-details-disclosure {border-top: 1px solid var(--line); padding-top: 18px; margin-top: 24px;}
+.model-details-disclosure > summary {font-size: 13px; margin-bottom: 18px;}
+.react-activity-calendar__tooltip {max-width: min(300px, calc(100vw - 24px)); white-space: normal; line-height: 1.6; padding: 9px 12px; z-index: 20;}
+.word-calendar-error {font-size: 13px; color: var(--muted);}
