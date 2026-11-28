@@ -19,6 +19,65 @@ window.ChinaDailyTopics = (() => {
       .sort((a, b) => b.weight - a.weight || a.topic.id - b.topic.id);
   }
 
+  function wordDistribution(topic, vocabularySize) {
+    const distribution = topic.word_distribution;
+    const panel = element('div', 'word-probabilities');
+    if (!distribution) return panel;
+    const caption = 'Topic ' + topic.id + ': probability of each word within this topic';
+    const scroll = element('div', 'word-table-scroll');
+    scroll.tabIndex = 0;
+    scroll.setAttribute('role', 'region');
+    scroll.setAttribute('aria-label', caption + '; scroll to see all 20 words');
+    const table = element('table', 'word-probability-table');
+    table.append(element('caption', '', caption));
+    const head = element('thead');
+    const header = element('tr');
+    for (const label of ['Word', 'Probability']) {
+      const cell = element('th', '', label);
+      cell.scope = 'col';
+      header.append(cell);
+    }
+    head.append(header);
+    const body = element('tbody');
+    for (const {word, probability} of distribution.top_words) {
+      const row = element('tr');
+      const label = element('th', '', word);
+      label.scope = 'row';
+      row.append(label, element('td', '', percent(probability, 4)));
+      body.append(row);
+    }
+    table.append(head, body);
+    scroll.append(table);
+    panel.append(scroll);
+    panel.append(element('p', 'word-mass', 'Top 20 words: ' + percent(distribution.top_words_mass) + ' · Remaining ' + (vocabularySize - 20).toLocaleString('en-US') + ' words: ' + percent(distribution.other_words_mass)));
+    panel.append(element('p', 'topic-help', 'Original probabilities over all ' + vocabularySize.toLocaleString('en-US') + ' model words; the displayed words have not been rescaled to total 100%.'));
+    panel.append(element('p', 'keyword-preview', 'Distinctive words (FREX) · ' + topic.keywords.frex.join(', ')));
+    return panel;
+  }
+
+  function articleWords(catalog, article, rows) {
+    const panel = element('section', 'article-topic-words');
+    panel.setAttribute('aria-label', 'Topic-defining word distributions');
+    const label = element('label', 'word-topic-select');
+    label.append(element('span', '', 'Topic-defining word distribution'));
+    const select = element('select');
+    select.setAttribute('aria-label', 'Word distribution for ' + article.title);
+    for (const {topic, weight} of rows) {
+      select.append(new Option(topic.id + '. ' + topic.label + ' (' + percent(weight) + ' of article)', topic.id));
+    }
+    label.append(select);
+    const explanation = element('p', 'topic-help', 'A topic is a distribution over words. Select any topic to inspect its defining words and probabilities. This distribution is shared across articles; it is not this article’s word counts.');
+    const display = element('div');
+    const update = () => {
+      const topic = catalog.topics.find(t => t.id === Number(select.value));
+      display.replaceChildren(wordDistribution(topic, catalog.model.vocabulary_size));
+    };
+    select.onchange = update;
+    update();
+    panel.append(label, explanation, display);
+    return panel;
+  }
+
   function keywords(topic) {
     const wrapper = element('div', 'topic-keywords');
     if (!topic.keywords) return wrapper;
@@ -46,7 +105,7 @@ window.ChinaDailyTopics = (() => {
       panel.append(element('p', 'topic-help', 'Topic weights have not yet been loaded for this article.'));
       return panel;
     }
-    panel.append(element('p', 'review-weight', 'Topic ' + reviewTopic.id + ' weight · ' + percent(article.topic_weights[reviewTopic.id - 1])));
+    panel.append(element('p', 'review-weight', 'Article’s topic ' + reviewTopic.id + ' weight · ' + percent(article.topic_weights[reviewTopic.id - 1])));
     if (rows[0].topic.id !== reviewTopic.id) {
       panel.append(element('p', 'topic-help', 'The model’s largest weight is topic ' + rows[0].topic.id + ', ' + rows[0].topic.label + '.'));
     }
@@ -64,7 +123,10 @@ window.ChinaDailyTopics = (() => {
       row.append(label, track);
       top.append(row);
     }
-    panel.append(top);
+    if (rows.every(row => row.topic.word_distribution) && catalog.model.vocabulary_size) {
+      panel.append(articleWords(catalog, article, rows));
+    }
+    panel.append(element('p', 'review-weight', 'Article topic mixture · top three'), top);
     const details = element('details', 'all-topic-weights');
     details.open = expanded;
     details.append(element('summary', '', 'All 25 topic weights'));
@@ -91,5 +153,5 @@ window.ChinaDailyTopics = (() => {
     panel.append(details);
     return panel;
   }
-  return {ranked, percent, keywords, mixture};
+  return {ranked, percent, keywords, mixture, wordDistribution};
 })();

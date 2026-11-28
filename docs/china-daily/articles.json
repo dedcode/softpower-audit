@@ -109,6 +109,134 @@
       "diagnostics": {
         "semantic_coherence": -44.7468447796862,
         "exclusivity": 9.7655779916063
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "percent",
+            "probability": 0.04119892165903604
+          },
+          {
+            "word": "year",
+            "probability": 0.030780636066507074
+          },
+          {
+            "word": "growth",
+            "probability": 0.020566186366790015
+          },
+          {
+            "word": "economic",
+            "probability": 0.014253510597296955
+          },
+          {
+            "word": "china's",
+            "probability": 0.011425487871577884
+          },
+          {
+            "word": "economy",
+            "probability": 0.01120276569412539
+          },
+          {
+            "word": "china",
+            "probability": 0.009045001332001744
+          },
+          {
+            "word": "rate",
+            "probability": 0.00851641048725261
+          },
+          {
+            "word": "policy",
+            "probability": 0.007777639674447063
+          },
+          {
+            "word": "market",
+            "probability": 0.006680629536441562
+          },
+          {
+            "word": "yuan",
+            "probability": 0.006502277549298698
+          },
+          {
+            "word": "demand",
+            "probability": 0.006425813816142175
+          },
+          {
+            "word": "billion",
+            "probability": 0.006289587203365307
+          },
+          {
+            "word": "consumption",
+            "probability": 0.005743179450317662
+          },
+          {
+            "word": "report",
+            "probability": 0.00558841406983914
+          },
+          {
+            "word": "increase",
+            "probability": 0.005360641425618689
+          },
+          {
+            "word": "government",
+            "probability": 0.00513296065390154
+          },
+          {
+            "word": "according",
+            "probability": 0.00513125051918112
+          },
+          {
+            "word": "prices",
+            "probability": 0.004991629140578093
+          },
+          {
+            "word": "trillion",
+            "probability": 0.004775847123756827
+          }
+        ],
+        "top_words_mass": 0.2173887902374756,
+        "other_words_mass": 0.7826112097625244,
+        "frex_words": [
+          {
+            "word": "fiscal",
+            "probability": 0.002880285335734438
+          },
+          {
+            "word": "monetary",
+            "probability": 0.0029370850669165646
+          },
+          {
+            "word": "gdp",
+            "probability": 0.004268496588953612
+          },
+          {
+            "word": "rate",
+            "probability": 0.00851641048725261
+          },
+          {
+            "word": "tax",
+            "probability": 0.004390923926171718
+          },
+          {
+            "word": "rates",
+            "probability": 0.0029709647615237854
+          },
+          {
+            "word": "percentage",
+            "probability": 0.0022812462470552107
+          },
+          {
+            "word": "inflation",
+            "probability": 0.0020902276331769983
+          },
+          {
+            "word": "trillion",
+            "probability": 0.004775847123756827
+          },
+          {
+            "word": "growth",
+            "probability": 0.020566186366790015
+          }
+        ]
       }
     },
     {
@@ -215,6 +343,134 @@
       "diagnostics": {
         "semantic_coherence": -28.7208723402557,
         "exclusivity": 9.7528457604376
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "china",
+            "probability": 0.05150680968322617
+          },
+          {
+            "word": "countries",
+            "probability": 0.02658426321371911
+          },
+          {
+            "word": "cooperation",
+            "probability": 0.024201712765495202
+          },
+          {
+            "word": "development",
+            "probability": 0.015542643363153285
+          },
+          {
+            "word": "global",
+            "probability": 0.013484365984658646
+          },
+          {
+            "word": "international",
+            "probability": 0.01279788950591573
+          },
+          {
+            "word": "world",
+            "probability": 0.01139686970710288
+          },
+          {
+            "word": "chinese",
+            "probability": 0.010842734299412092
+          },
+          {
+            "word": "economic",
+            "probability": 0.010370115007906194
+          },
+          {
+            "word": "china's",
+            "probability": 0.007905726162687239
+          },
+          {
+            "word": "road",
+            "probability": 0.007844061449683255
+          },
+          {
+            "word": "initiative",
+            "probability": 0.0075220172419940765
+          },
+          {
+            "word": "trade",
+            "probability": 0.007258642114801641
+          },
+          {
+            "word": "president",
+            "probability": 0.00720813876517014
+          },
+          {
+            "word": "belt",
+            "probability": 0.006505324990942593
+          },
+          {
+            "word": "africa",
+            "probability": 0.006482048782246084
+          },
+          {
+            "word": "new",
+            "probability": 0.0054068493464425275
+          },
+          {
+            "word": "exchanges",
+            "probability": 0.005169408668520308
+          },
+          {
+            "word": "relations",
+            "probability": 0.004932833482979779
+          },
+          {
+            "word": "asia",
+            "probability": 0.00490423754737472
+          }
+        ],
+        "top_words_mass": 0.24786669208343168,
+        "other_words_mass": 0.7521333079165683,
+        "frex_words": [
+          {
+            "word": "africa",
+            "probability": 0.006482048782246084
+          },
+          {
+            "word": "cooperation",
+            "probability": 0.024201712765495202
+          },
+          {
+            "word": "brics",
+            "probability": 0.0019253136571995072
+          },
+          {
+            "word": "belt",
+            "probability": 0.006505324990942593
+          },
+          {
+            "word": "bri",
+            "probability": 0.0018117235047677902
+          },
+          {
+            "word": "initiative",
+            "probability": 0.0075220172419940765
+          },
+          {
+            "word": "asean",
+            "probability": 0.0026821205372146314
+          },
+          {
+            "word": "forum",
+            "probability": 0.004381450212937644
+          },
+          {
+            "word": "sco",
+            "probability": 0.0010392066965686014
+          },
+          {
+            "word": "mutual",
+            "probability": 0.0039755018223672335
+          }
+        ]
       }
     },
     {
@@ -321,6 +577,134 @@
       "diagnostics": {
         "semantic_coherence": -67.6005597807958,
         "exclusivity": 9.73783668032472
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "production",
+            "probability": 0.019358200338715777
+          },
+          {
+            "word": "products",
+            "probability": 0.018505545867151033
+          },
+          {
+            "word": "food",
+            "probability": 0.015589314375661585
+          },
+          {
+            "word": "china",
+            "probability": 0.014739078772722496
+          },
+          {
+            "word": "oil",
+            "probability": 0.013301166642498422
+          },
+          {
+            "word": "agricultural",
+            "probability": 0.012459695994146694
+          },
+          {
+            "word": "million",
+            "probability": 0.01150398491105565
+          },
+          {
+            "word": "industry",
+            "probability": 0.011211678599390902
+          },
+          {
+            "word": "year",
+            "probability": 0.010979883772210918
+          },
+          {
+            "word": "company",
+            "probability": 0.010724644363971239
+          },
+          {
+            "word": "tons",
+            "probability": 0.009049544561648533
+          },
+          {
+            "word": "percent",
+            "probability": 0.008740617613863631
+          },
+          {
+            "word": "billion",
+            "probability": 0.007352516079010398
+          },
+          {
+            "word": "market",
+            "probability": 0.006830505653190447
+          },
+          {
+            "word": "steel",
+            "probability": 0.006673601668971323
+          },
+          {
+            "word": "supply",
+            "probability": 0.006370487104747229
+          },
+          {
+            "word": "agriculture",
+            "probability": 0.006224003828849296
+          },
+          {
+            "word": "gas",
+            "probability": 0.006171225522296837
+          },
+          {
+            "word": "farmers",
+            "probability": 0.0060006874581176066
+          },
+          {
+            "word": "exports",
+            "probability": 0.0052489158099957665
+          }
+        ],
+        "top_words_mass": 0.2070352989382158,
+        "other_words_mass": 0.7929647010617842,
+        "frex_words": [
+          {
+            "word": "crude",
+            "probability": 0.002484994769259981
+          },
+          {
+            "word": "grain",
+            "probability": 0.003609590053740756
+          },
+          {
+            "word": "dairy",
+            "probability": 0.0020006834178643088
+          },
+          {
+            "word": "oil",
+            "probability": 0.013301166642498422
+          },
+          {
+            "word": "agricultural",
+            "probability": 0.012459695994146694
+          },
+          {
+            "word": "steel",
+            "probability": 0.006673601668971323
+          },
+          {
+            "word": "lng",
+            "probability": 0.0013601646047165996
+          },
+          {
+            "word": "machinery",
+            "probability": 0.002799094287518956
+          },
+          {
+            "word": "ore",
+            "probability": 0.0012080499071981437
+          },
+          {
+            "word": "raw",
+            "probability": 0.002769090360113675
+          }
+        ]
       }
     },
     {
@@ -427,6 +811,134 @@
       "diagnostics": {
         "semantic_coherence": -112.019903106435,
         "exclusivity": 9.7711570690467
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "space",
+            "probability": 0.01643881981093515
+          },
+          {
+            "word": "china",
+            "probability": 0.013840027890164282
+          },
+          {
+            "word": "air",
+            "probability": 0.00977789345910976
+          },
+          {
+            "word": "aircraft",
+            "probability": 0.009335793227573908
+          },
+          {
+            "word": "aviation",
+            "probability": 0.008829043133003816
+          },
+          {
+            "word": "flight",
+            "probability": 0.007467038266238878
+          },
+          {
+            "word": "china's",
+            "probability": 0.005909254616587584
+          },
+          {
+            "word": "satellite",
+            "probability": 0.005637426301531195
+          },
+          {
+            "word": "sea",
+            "probability": 0.005477791775706866
+          },
+          {
+            "word": "launch",
+            "probability": 0.005354367965341166
+          },
+          {
+            "word": "long",
+            "probability": 0.0051720187847180115
+          },
+          {
+            "word": "according",
+            "probability": 0.005014115387454709
+          },
+          {
+            "word": "ship",
+            "probability": 0.004832972519107966
+          },
+          {
+            "word": "airlines",
+            "probability": 0.0048304083851761015
+          },
+          {
+            "word": "chinese",
+            "probability": 0.004747197235795388
+          },
+          {
+            "word": "scientists",
+            "probability": 0.0046463044946588065
+          },
+          {
+            "word": "airport",
+            "probability": 0.00464471167036532
+          },
+          {
+            "word": "research",
+            "probability": 0.0045277482094296705
+          },
+          {
+            "word": "passengers",
+            "probability": 0.004363848587697914
+          },
+          {
+            "word": "mission",
+            "probability": 0.004345219244752963
+          }
+        ],
+        "top_words_mass": 0.13519200096534945,
+        "other_words_mass": 0.8648079990346506,
+        "frex_words": [
+          {
+            "word": "orbit",
+            "probability": 0.002399762473205606
+          },
+          {
+            "word": "aviation",
+            "probability": 0.008829043133003816
+          },
+          {
+            "word": "spacecraft",
+            "probability": 0.001887443906982123
+          },
+          {
+            "word": "satellites",
+            "probability": 0.0024759179357523257
+          },
+          {
+            "word": "satellite",
+            "probability": 0.005637426301531195
+          },
+          {
+            "word": "aircraft",
+            "probability": 0.009335793227573908
+          },
+          {
+            "word": "carrier",
+            "probability": 0.003895532086625764
+          },
+          {
+            "word": "astronauts",
+            "probability": 0.0017628258773601951
+          },
+          {
+            "word": "manned",
+            "probability": 0.00163561163878781
+          },
+          {
+            "word": "airbus",
+            "probability": 0.0016269576089529534
+          }
+        ]
       }
     },
     {
@@ -533,6 +1045,134 @@
       "diagnostics": {
         "semantic_coherence": -53.0318548993361,
         "exclusivity": 9.87541776915136
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "hong",
+            "probability": 0.019044798018804734
+          },
+          {
+            "word": "national",
+            "probability": 0.017167355209364278
+          },
+          {
+            "word": "kong",
+            "probability": 0.016704806705497316
+          },
+          {
+            "word": "development",
+            "probability": 0.015725395646854906
+          },
+          {
+            "word": "party",
+            "probability": 0.014578817767449279
+          },
+          {
+            "word": "committee",
+            "probability": 0.013083305654347175
+          },
+          {
+            "word": "central",
+            "probability": 0.012456084290764384
+          },
+          {
+            "word": "people's",
+            "probability": 0.010031249782965972
+          },
+          {
+            "word": "people",
+            "probability": 0.009610245682678998
+          },
+          {
+            "word": "government",
+            "probability": 0.009376065876173399
+          },
+          {
+            "word": "china",
+            "probability": 0.00836791497365043
+          },
+          {
+            "word": "country",
+            "probability": 0.007658936245466166
+          },
+          {
+            "word": "reform",
+            "probability": 0.007582643098983405
+          },
+          {
+            "word": "new",
+            "probability": 0.007363367296372457
+          },
+          {
+            "word": "political",
+            "probability": 0.007195077717212306
+          },
+          {
+            "word": "chinese",
+            "probability": 0.0063254600876851115
+          },
+          {
+            "word": "rights",
+            "probability": 0.006141629611905585
+          },
+          {
+            "word": "social",
+            "probability": 0.006073120648555876
+          },
+          {
+            "word": "cpc",
+            "probability": 0.00607190960864965
+          },
+          {
+            "word": "law",
+            "probability": 0.005918353896709515
+          }
+        ],
+        "top_words_mass": 0.20647653782009096,
+        "other_words_mass": 0.793523462179909,
+        "frex_words": [
+          {
+            "word": "cpc",
+            "probability": 0.00607190960864965
+          },
+          {
+            "word": "communist",
+            "probability": 0.005555847678165016
+          },
+          {
+            "word": "hong",
+            "probability": 0.019044798018804734
+          },
+          {
+            "word": "kong",
+            "probability": 0.016704806705497316
+          },
+          {
+            "word": "committee",
+            "probability": 0.013083305654347175
+          },
+          {
+            "word": "npc",
+            "probability": 0.0016938637081712615
+          },
+          {
+            "word": "kong's",
+            "probability": 0.0019779883831948395
+          },
+          {
+            "word": "congress",
+            "probability": 0.005678316254058432
+          },
+          {
+            "word": "socialist",
+            "probability": 0.001755708405154045
+          },
+          {
+            "word": "sar",
+            "probability": 0.0013620759715191587
+          }
+        ]
       }
     },
     {
@@ -641,6 +1281,134 @@
       "diagnostics": {
         "semantic_coherence": -53.40973547536,
         "exclusivity": 9.43781317078357
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "people",
+            "probability": 0.016976309135153626
+          },
+          {
+            "word": "time",
+            "probability": 0.010398819530105567
+          },
+          {
+            "word": "like",
+            "probability": 0.010114335248757824
+          },
+          {
+            "word": "it's",
+            "probability": 0.00995212521671426
+          },
+          {
+            "word": "just",
+            "probability": 0.009889581714530707
+          },
+          {
+            "word": "years",
+            "probability": 0.007799785428506394
+          },
+          {
+            "word": "way",
+            "probability": 0.006521180857583609
+          },
+          {
+            "word": "world",
+            "probability": 0.006473079240550996
+          },
+          {
+            "word": "life",
+            "probability": 0.00605175659238087
+          },
+          {
+            "word": "think",
+            "probability": 0.00567275079691715
+          },
+          {
+            "word": "don't",
+            "probability": 0.005027819804622062
+          },
+          {
+            "word": "make",
+            "probability": 0.0048668037818560845
+          },
+          {
+            "word": "good",
+            "probability": 0.004855635528417883
+          },
+          {
+            "word": "know",
+            "probability": 0.004736532156254157
+          },
+          {
+            "word": "chinese",
+            "probability": 0.004488345939788943
+          },
+          {
+            "word": "want",
+            "probability": 0.004394891972321614
+          },
+          {
+            "word": "work",
+            "probability": 0.004148818726950091
+          },
+          {
+            "word": "need",
+            "probability": 0.004102896763899035
+          },
+          {
+            "word": "things",
+            "probability": 0.0038287191342140517
+          },
+          {
+            "word": "really",
+            "probability": 0.0037240493599674245
+          }
+        ],
+        "top_words_mass": 0.13402423692949234,
+        "other_words_mass": 0.8659757630705076,
+        "frex_words": [
+          {
+            "word": "thing",
+            "probability": 0.0021544723477116318
+          },
+          {
+            "word": "things",
+            "probability": 0.0038287191342140517
+          },
+          {
+            "word": "know",
+            "probability": 0.004736532156254157
+          },
+          {
+            "word": "that's",
+            "probability": 0.003321402232944644
+          },
+          {
+            "word": "don't",
+            "probability": 0.005027819804622062
+          },
+          {
+            "word": "actually",
+            "probability": 0.001743185964274078
+          },
+          {
+            "word": "there's",
+            "probability": 0.00150869076100096
+          },
+          {
+            "word": "what's",
+            "probability": 0.0007855076073617322
+          },
+          {
+            "word": "isn't",
+            "probability": 0.0008192503913788641
+          },
+          {
+            "word": "think",
+            "probability": 0.00567275079691715
+          }
+        ]
       }
     },
     {
@@ -747,6 +1515,134 @@
       "diagnostics": {
         "semantic_coherence": -74.6508577761492,
         "exclusivity": 9.86801133416232
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "health",
+            "probability": 0.023872272998763187
+          },
+          {
+            "word": "medical",
+            "probability": 0.019437281850789023
+          },
+          {
+            "word": "covid",
+            "probability": 0.014507685705140168
+          },
+          {
+            "word": "pandemic",
+            "probability": 0.009001396813812042
+          },
+          {
+            "word": "people",
+            "probability": 0.00874573521415845
+          },
+          {
+            "word": "hospital",
+            "probability": 0.008550942318594514
+          },
+          {
+            "word": "patients",
+            "probability": 0.008456121300779192
+          },
+          {
+            "word": "virus",
+            "probability": 0.008437266021664903
+          },
+          {
+            "word": "control",
+            "probability": 0.008320885331136238
+          },
+          {
+            "word": "coronavirus",
+            "probability": 0.007941173087482316
+          },
+          {
+            "word": "cases",
+            "probability": 0.00791967318935501
+          },
+          {
+            "word": "outbreak",
+            "probability": 0.006892484834126549
+          },
+          {
+            "word": "epidemic",
+            "probability": 0.006879950926206103
+          },
+          {
+            "word": "disease",
+            "probability": 0.006591803997125409
+          },
+          {
+            "word": "treatment",
+            "probability": 0.006490407064797817
+          },
+          {
+            "word": "prevention",
+            "probability": 0.005774449636751627
+          },
+          {
+            "word": "china",
+            "probability": 0.005146119169772099
+          },
+          {
+            "word": "public",
+            "probability": 0.004840220820569375
+          },
+          {
+            "word": "hospitals",
+            "probability": 0.004706231446026291
+          },
+          {
+            "word": "novel",
+            "probability": 0.0043998321730081905
+          }
+        ],
+        "top_words_mass": 0.1769119339000585,
+        "other_words_mass": 0.8230880660999416,
+        "frex_words": [
+          {
+            "word": "patients",
+            "probability": 0.008456121300779192
+          },
+          {
+            "word": "virus",
+            "probability": 0.008437266021664903
+          },
+          {
+            "word": "vaccine",
+            "probability": 0.004251394058293525
+          },
+          {
+            "word": "infections",
+            "probability": 0.0032770475100628214
+          },
+          {
+            "word": "tcm",
+            "probability": 0.002207010420327117
+          },
+          {
+            "word": "infected",
+            "probability": 0.0020434408740106907
+          },
+          {
+            "word": "infection",
+            "probability": 0.0018930700230742642
+          },
+          {
+            "word": "doctors",
+            "probability": 0.003800752887415339
+          },
+          {
+            "word": "disease",
+            "probability": 0.006591803997125409
+          },
+          {
+            "word": "vaccination",
+            "probability": 0.0014334725946635557
+          }
+        ]
       }
     },
     {
@@ -855,6 +1751,134 @@
       "diagnostics": {
         "semantic_coherence": -73.9805335451,
         "exclusivity": 9.11998261582033
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "people",
+            "probability": 0.0075234188710657755
+          },
+          {
+            "word": "food",
+            "probability": 0.007434365109608578
+          },
+          {
+            "word": "day",
+            "probability": 0.007427225008589291
+          },
+          {
+            "word": "old",
+            "probability": 0.007364195646821987
+          },
+          {
+            "word": "year",
+            "probability": 0.007198617443763399
+          },
+          {
+            "word": "family",
+            "probability": 0.006647305687420657
+          },
+          {
+            "word": "home",
+            "probability": 0.0065522462355117675
+          },
+          {
+            "word": "tea",
+            "probability": 0.005494846182764079
+          },
+          {
+            "word": "like",
+            "probability": 0.0046415558427507055
+          },
+          {
+            "word": "time",
+            "probability": 0.004621924830756824
+          },
+          {
+            "word": "yuan",
+            "probability": 0.00460801635722257
+          },
+          {
+            "word": "beijing",
+            "probability": 0.004532745688395159
+          },
+          {
+            "word": "new",
+            "probability": 0.003424450296184313
+          },
+          {
+            "word": "restaurant",
+            "probability": 0.0034174890461177304
+          },
+          {
+            "word": "festival",
+            "probability": 0.0032117594068031548
+          },
+          {
+            "word": "make",
+            "probability": 0.0031081879054746615
+          },
+          {
+            "word": "spring",
+            "probability": 0.0029704660175501117
+          },
+          {
+            "word": "night",
+            "probability": 0.0029675984820627054
+          },
+          {
+            "word": "wine",
+            "probability": 0.0028758467532315375
+          },
+          {
+            "word": "province",
+            "probability": 0.002858725925332066
+          }
+        ],
+        "top_words_mass": 0.09888098673742707,
+        "other_words_mass": 0.9011190132625729,
+        "frex_words": [
+          {
+            "word": "restaurant",
+            "probability": 0.0034174890461177304
+          },
+          {
+            "word": "dishes",
+            "probability": 0.0017919599773733217
+          },
+          {
+            "word": "pet",
+            "probability": 0.0017135228394238727
+          },
+          {
+            "word": "dish",
+            "probability": 0.0010994630013629423
+          },
+          {
+            "word": "noodles",
+            "probability": 0.0010002008079581038
+          },
+          {
+            "word": "dog",
+            "probability": 0.0013301172452968727
+          },
+          {
+            "word": "pets",
+            "probability": 0.0008349822240020438
+          },
+          {
+            "word": "soup",
+            "probability": 0.0006968284402545041
+          },
+          {
+            "word": "sauce",
+            "probability": 0.0006944046891579661
+          },
+          {
+            "word": "chef",
+            "probability": 0.0010844621183547856
+          }
+        ]
       }
     },
     {
@@ -961,6 +1985,134 @@
       "diagnostics": {
         "semantic_coherence": -87.5125444446735,
         "exclusivity": 9.87882897926991
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "energy",
+            "probability": 0.0377174142462462
+          },
+          {
+            "word": "power",
+            "probability": 0.020541024286828427
+          },
+          {
+            "word": "carbon",
+            "probability": 0.015061996278501563
+          },
+          {
+            "word": "green",
+            "probability": 0.014452083960701311
+          },
+          {
+            "word": "climate",
+            "probability": 0.013102616160152855
+          },
+          {
+            "word": "water",
+            "probability": 0.012963059533140045
+          },
+          {
+            "word": "environmental",
+            "probability": 0.012620547673999484
+          },
+          {
+            "word": "china",
+            "probability": 0.01188880635321379
+          },
+          {
+            "word": "coal",
+            "probability": 0.008026580275008374
+          },
+          {
+            "word": "emissions",
+            "probability": 0.007805724415823163
+          },
+          {
+            "word": "change",
+            "probability": 0.006860522626887778
+          },
+          {
+            "word": "pollution",
+            "probability": 0.006833802043975743
+          },
+          {
+            "word": "percent",
+            "probability": 0.00676434809283985
+          },
+          {
+            "word": "capacity",
+            "probability": 0.006323459077911267
+          },
+          {
+            "word": "waste",
+            "probability": 0.006118830573664883
+          },
+          {
+            "word": "solar",
+            "probability": 0.006028524240877329
+          },
+          {
+            "word": "air",
+            "probability": 0.005924606776958749
+          },
+          {
+            "word": "nuclear",
+            "probability": 0.005883141614513904
+          },
+          {
+            "word": "clean",
+            "probability": 0.005521241497128119
+          },
+          {
+            "word": "electricity",
+            "probability": 0.005414918366407362
+          }
+        ],
+        "top_words_mass": 0.2158532480947802,
+        "other_words_mass": 0.7841467519052198,
+        "frex_words": [
+          {
+            "word": "carbon",
+            "probability": 0.015061996278501563
+          },
+          {
+            "word": "emissions",
+            "probability": 0.007805724415823163
+          },
+          {
+            "word": "renewable",
+            "probability": 0.00424604387875086
+          },
+          {
+            "word": "pollution",
+            "probability": 0.006833802043975743
+          },
+          {
+            "word": "dioxide",
+            "probability": 0.0020675338662837217
+          },
+          {
+            "word": "coal",
+            "probability": 0.008026580275008374
+          },
+          {
+            "word": "hydrogen",
+            "probability": 0.003190309593780571
+          },
+          {
+            "word": "waste",
+            "probability": 0.006118830573664883
+          },
+          {
+            "word": "electricity",
+            "probability": 0.005414918366407362
+          },
+          {
+            "word": "grid",
+            "probability": 0.0029667018690356256
+          }
+        ]
       }
     },
     {
@@ -1067,6 +2219,134 @@
       "diagnostics": {
         "semantic_coherence": -96.8994435728952,
         "exclusivity": 9.72828644233059
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "china",
+            "probability": 0.026919945819768507
+          },
+          {
+            "word": "taiwan",
+            "probability": 0.02498320695361742
+          },
+          {
+            "word": "japan",
+            "probability": 0.018471944093305617
+          },
+          {
+            "word": "military",
+            "probability": 0.016569261693654733
+          },
+          {
+            "word": "japanese",
+            "probability": 0.01636942303772463
+          },
+          {
+            "word": "chinese",
+            "probability": 0.012977257975964388
+          },
+          {
+            "word": "war",
+            "probability": 0.011706107038017523
+          },
+          {
+            "word": "sea",
+            "probability": 0.008002249416479935
+          },
+          {
+            "word": "defense",
+            "probability": 0.007835654119754848
+          },
+          {
+            "word": "china's",
+            "probability": 0.007709489843943156
+          },
+          {
+            "word": "south",
+            "probability": 0.007662225039388366
+          },
+          {
+            "word": "island",
+            "probability": 0.007261880863546708
+          },
+          {
+            "word": "mainland",
+            "probability": 0.007123746563141975
+          },
+          {
+            "word": "japan's",
+            "probability": 0.006208106400360138
+          },
+          {
+            "word": "peace",
+            "probability": 0.006072350279232274
+          },
+          {
+            "word": "foreign",
+            "probability": 0.0059612637908534796
+          },
+          {
+            "word": "forces",
+            "probability": 0.005257112126907823
+          },
+          {
+            "word": "army",
+            "probability": 0.004663919842761471
+          },
+          {
+            "word": "relations",
+            "probability": 0.004563051643588417
+          },
+          {
+            "word": "beijing",
+            "probability": 0.004407741268600782
+          }
+        ],
+        "top_words_mass": 0.2107259378106122,
+        "other_words_mass": 0.7892740621893878,
+        "frex_words": [
+          {
+            "word": "straits",
+            "probability": 0.004362549843948037
+          },
+          {
+            "word": "taiwan",
+            "probability": 0.02498320695361742
+          },
+          {
+            "word": "strait",
+            "probability": 0.003333736308674713
+          },
+          {
+            "word": "abe",
+            "probability": 0.002401621203103664
+          },
+          {
+            "word": "taiwan's",
+            "probability": 0.001659734624496116
+          },
+          {
+            "word": "territorial",
+            "probability": 0.0027778256427742863
+          },
+          {
+            "word": "japan's",
+            "probability": 0.006208106400360138
+          },
+          {
+            "word": "reunification",
+            "probability": 0.0018253854946972477
+          },
+          {
+            "word": "japanese",
+            "probability": 0.01636942303772463
+          },
+          {
+            "word": "dpp",
+            "probability": 0.001354578067461337
+          }
+        ]
       }
     },
     {
@@ -1175,6 +2455,134 @@
       "diagnostics": {
         "semantic_coherence": -54.3371766607173,
         "exclusivity": 9.79297102853763
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "market",
+            "probability": 0.02512187200414746
+          },
+          {
+            "word": "financial",
+            "probability": 0.021361234423500977
+          },
+          {
+            "word": "companies",
+            "probability": 0.020356076721356395
+          },
+          {
+            "word": "investment",
+            "probability": 0.017553344226618625
+          },
+          {
+            "word": "china",
+            "probability": 0.016644529312897265
+          },
+          {
+            "word": "foreign",
+            "probability": 0.015277500203796868
+          },
+          {
+            "word": "bank",
+            "probability": 0.01255894124398739
+          },
+          {
+            "word": "business",
+            "probability": 0.011698951168978918
+          },
+          {
+            "word": "chinese",
+            "probability": 0.011000766021243415
+          },
+          {
+            "word": "billion",
+            "probability": 0.010817365788639913
+          },
+          {
+            "word": "capital",
+            "probability": 0.00969314725847688
+          },
+          {
+            "word": "yuan",
+            "probability": 0.009177788753278805
+          },
+          {
+            "word": "investors",
+            "probability": 0.008644007122245183
+          },
+          {
+            "word": "private",
+            "probability": 0.007344804669840211
+          },
+          {
+            "word": "enterprises",
+            "probability": 0.006836230969572662
+          },
+          {
+            "word": "credit",
+            "probability": 0.006598242616009118
+          },
+          {
+            "word": "banks",
+            "probability": 0.005940483127409372
+          },
+          {
+            "word": "finance",
+            "probability": 0.005778037605658266
+          },
+          {
+            "word": "shanghai",
+            "probability": 0.005740753511302611
+          },
+          {
+            "word": "exchange",
+            "probability": 0.005684781938806031
+          }
+        ],
+        "top_words_mass": 0.23382885868776637,
+        "other_words_mass": 0.7661711413122336,
+        "frex_words": [
+          {
+            "word": "investors",
+            "probability": 0.008644007122245183
+          },
+          {
+            "word": "soes",
+            "probability": 0.0015553984660417915
+          },
+          {
+            "word": "banking",
+            "probability": 0.003086785612486796
+          },
+          {
+            "word": "banks",
+            "probability": 0.005940483127409372
+          },
+          {
+            "word": "stock",
+            "probability": 0.005037304510126795
+          },
+          {
+            "word": "renminbi",
+            "probability": 0.002223959094483558
+          },
+          {
+            "word": "securities",
+            "probability": 0.004375369663985765
+          },
+          {
+            "word": "financing",
+            "probability": 0.004707511923558846
+          },
+          {
+            "word": "financial",
+            "probability": 0.021361234423500977
+          },
+          {
+            "word": "currency",
+            "probability": 0.002689179665463878
+          }
+        ]
       }
     },
     {
@@ -1281,6 +2689,134 @@
       "diagnostics": {
         "semantic_coherence": -68.9989320189513,
         "exclusivity": 9.63736690809078
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "students",
+            "probability": 0.022682294734563492
+          },
+          {
+            "word": "university",
+            "probability": 0.019567848072775045
+          },
+          {
+            "word": "school",
+            "probability": 0.01887199554344844
+          },
+          {
+            "word": "education",
+            "probability": 0.01879864945255893
+          },
+          {
+            "word": "children",
+            "probability": 0.01338185939100969
+          },
+          {
+            "word": "chinese",
+            "probability": 0.009603904935888767
+          },
+          {
+            "word": "people",
+            "probability": 0.00803577246095785
+          },
+          {
+            "word": "young",
+            "probability": 0.007723781552911952
+          },
+          {
+            "word": "china",
+            "probability": 0.0074679931937124055
+          },
+          {
+            "word": "year",
+            "probability": 0.007359080105014432
+          },
+          {
+            "word": "schools",
+            "probability": 0.007356419869893655
+          },
+          {
+            "word": "training",
+            "probability": 0.007116064663090454
+          },
+          {
+            "word": "parents",
+            "probability": 0.0062965500667867295
+          },
+          {
+            "word": "work",
+            "probability": 0.006295096678441074
+          },
+          {
+            "word": "college",
+            "probability": 0.005979590822888231
+          },
+          {
+            "word": "years",
+            "probability": 0.005813066643435002
+          },
+          {
+            "word": "help",
+            "probability": 0.00575300934501207
+          },
+          {
+            "word": "program",
+            "probability": 0.005593144883109558
+          },
+          {
+            "word": "women",
+            "probability": 0.00545111486304062
+          },
+          {
+            "word": "job",
+            "probability": 0.005416100288095438
+          }
+        ],
+        "top_words_mass": 0.19456333756663383,
+        "other_words_mass": 0.8054366624333662,
+        "frex_words": [
+          {
+            "word": "students",
+            "probability": 0.022682294734563492
+          },
+          {
+            "word": "teachers",
+            "probability": 0.0047242892280624435
+          },
+          {
+            "word": "teaching",
+            "probability": 0.003235348607429127
+          },
+          {
+            "word": "graduates",
+            "probability": 0.00241157363531568
+          },
+          {
+            "word": "school",
+            "probability": 0.01887199554344844
+          },
+          {
+            "word": "schools",
+            "probability": 0.007356419869893655
+          },
+          {
+            "word": "vocational",
+            "probability": 0.0022047893992056733
+          },
+          {
+            "word": "campus",
+            "probability": 0.0019321247967708502
+          },
+          {
+            "word": "education",
+            "probability": 0.01879864945255893
+          },
+          {
+            "word": "student",
+            "probability": 0.0052125023085066455
+          }
+        ]
       }
     },
     {
@@ -1389,6 +2925,134 @@
       "diagnostics": {
         "semantic_coherence": -54.1949027635499,
         "exclusivity": 9.82280002249605
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "city",
+            "probability": 0.02417036289391401
+          },
+          {
+            "word": "province",
+            "probability": 0.021047143325246973
+          },
+          {
+            "word": "beijing",
+            "probability": 0.016024805960893344
+          },
+          {
+            "word": "area",
+            "probability": 0.012516074214353358
+          },
+          {
+            "word": "cities",
+            "probability": 0.012357815765790118
+          },
+          {
+            "word": "new",
+            "probability": 0.010956587996504423
+          },
+          {
+            "word": "local",
+            "probability": 0.01091657648257611
+          },
+          {
+            "word": "construction",
+            "probability": 0.010864034780716056
+          },
+          {
+            "word": "yuan",
+            "probability": 0.010181524855977408
+          },
+          {
+            "word": "shanghai",
+            "probability": 0.008951802392792222
+          },
+          {
+            "word": "high",
+            "probability": 0.00876885593665399
+          },
+          {
+            "word": "guangdong",
+            "probability": 0.008575670222220942
+          },
+          {
+            "word": "railway",
+            "probability": 0.007919741121762306
+          },
+          {
+            "word": "development",
+            "probability": 0.007789767586463624
+          },
+          {
+            "word": "project",
+            "probability": 0.0075742477013817245
+          },
+          {
+            "word": "center",
+            "probability": 0.007446624463128135
+          },
+          {
+            "word": "government",
+            "probability": 0.007155933990144575
+          },
+          {
+            "word": "according",
+            "probability": 0.0067683100922944685
+          },
+          {
+            "word": "district",
+            "probability": 0.006681186549592499
+          },
+          {
+            "word": "zone",
+            "probability": 0.006629633508687479
+          }
+        ],
+        "top_words_mass": 0.21329669984109376,
+        "other_words_mass": 0.7867033001589062,
+        "frex_words": [
+          {
+            "word": "railway",
+            "probability": 0.007919741121762306
+          },
+          {
+            "word": "rail",
+            "probability": 0.0031202318435607787
+          },
+          {
+            "word": "zone",
+            "probability": 0.006629633508687479
+          },
+          {
+            "word": "trains",
+            "probability": 0.0029032481257379346
+          },
+          {
+            "word": "qingdao",
+            "probability": 0.0028800996281459867
+          },
+          {
+            "word": "guangdong",
+            "probability": 0.008575670222220942
+          },
+          {
+            "word": "city's",
+            "probability": 0.006496160885398893
+          },
+          {
+            "word": "tianjin",
+            "probability": 0.0049555400494414635
+          },
+          {
+            "word": "municipal",
+            "probability": 0.0025482795757418805
+          },
+          {
+            "word": "chongqing",
+            "probability": 0.0033564873572832026
+          }
+        ]
       }
     },
     {
@@ -1495,6 +3159,134 @@
       "diagnostics": {
         "semantic_coherence": -85.9148124432055,
         "exclusivity": 9.67644048441304
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "village",
+            "probability": 0.013430280934077044
+          },
+          {
+            "word": "local",
+            "probability": 0.011912423419890234
+          },
+          {
+            "word": "county",
+            "probability": 0.010245776618543563
+          },
+          {
+            "word": "rural",
+            "probability": 0.009901959545810175
+          },
+          {
+            "word": "region",
+            "probability": 0.007855949170630103
+          },
+          {
+            "word": "xinjiang",
+            "probability": 0.007595707400891304
+          },
+          {
+            "word": "water",
+            "probability": 0.007275002871916384
+          },
+          {
+            "word": "autonomous",
+            "probability": 0.007180181069714131
+          },
+          {
+            "word": "river",
+            "probability": 0.007047572330995056
+          },
+          {
+            "word": "year",
+            "probability": 0.00682483545269479
+          },
+          {
+            "word": "poverty",
+            "probability": 0.00649622840837347
+          },
+          {
+            "word": "areas",
+            "probability": 0.006472066408392857
+          },
+          {
+            "word": "years",
+            "probability": 0.00635523836650714
+          },
+          {
+            "word": "province",
+            "probability": 0.005822351721240731
+          },
+          {
+            "word": "yuan",
+            "probability": 0.0056972550314474445
+          },
+          {
+            "word": "area",
+            "probability": 0.005482559606562723
+          },
+          {
+            "word": "people",
+            "probability": 0.005366853406258669
+          },
+          {
+            "word": "villagers",
+            "probability": 0.005103737417996732
+          },
+          {
+            "word": "species",
+            "probability": 0.004697558049227821
+          },
+          {
+            "word": "ethnic",
+            "probability": 0.004672037178063491
+          }
+        ],
+        "top_words_mass": 0.14543557440923385,
+        "other_words_mass": 0.8545644255907662,
+        "frex_words": [
+          {
+            "word": "villagers",
+            "probability": 0.005103737417996732
+          },
+          {
+            "word": "species",
+            "probability": 0.004697558049227821
+          },
+          {
+            "word": "tibetan",
+            "probability": 0.003102031415926001
+          },
+          {
+            "word": "wetland",
+            "probability": 0.00115140549641619
+          },
+          {
+            "word": "pandas",
+            "probability": 0.0016918412828106993
+          },
+          {
+            "word": "lhasa",
+            "probability": 0.0012739885910916713
+          },
+          {
+            "word": "trees",
+            "probability": 0.0035518256512189496
+          },
+          {
+            "word": "village",
+            "probability": 0.013430280934077044
+          },
+          {
+            "word": "grassland",
+            "probability": 0.0012243716241992022
+          },
+          {
+            "word": "wildlife",
+            "probability": 0.0022586862268116578
+          }
+        ]
       }
     },
     {
@@ -1601,6 +3393,134 @@
       "diagnostics": {
         "semantic_coherence": -76.4236511016703,
         "exclusivity": 9.79113949167919
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "tourism",
+            "probability": 0.02179262548103156
+          },
+          {
+            "word": "year",
+            "probability": 0.01891328189966145
+          },
+          {
+            "word": "chinese",
+            "probability": 0.018762568586938755
+          },
+          {
+            "word": "trade",
+            "probability": 0.016561708047171664
+          },
+          {
+            "word": "china",
+            "probability": 0.01637877652262396
+          },
+          {
+            "word": "travel",
+            "probability": 0.01505127588477705
+          },
+          {
+            "word": "international",
+            "probability": 0.01360128665921811
+          },
+          {
+            "word": "tourists",
+            "probability": 0.009035235791245053
+          },
+          {
+            "word": "percent",
+            "probability": 0.008901675992399553
+          },
+          {
+            "word": "overseas",
+            "probability": 0.007843708330685206
+          },
+          {
+            "word": "foreign",
+            "probability": 0.007713755550107668
+          },
+          {
+            "word": "free",
+            "probability": 0.006645200803270263
+          },
+          {
+            "word": "border",
+            "probability": 0.006616689574644399
+          },
+          {
+            "word": "services",
+            "probability": 0.006508602382987782
+          },
+          {
+            "word": "business",
+            "probability": 0.006293701562789924
+          },
+          {
+            "word": "according",
+            "probability": 0.006239207015693921
+          },
+          {
+            "word": "number",
+            "probability": 0.0062340689202024565
+          },
+          {
+            "word": "commerce",
+            "probability": 0.0060843414180618135
+          },
+          {
+            "word": "hainan",
+            "probability": 0.005885185690191612
+          },
+          {
+            "word": "million",
+            "probability": 0.005845064068725188
+          }
+        ],
+        "top_words_mass": 0.21090796018242738,
+        "other_words_mass": 0.7890920398175726,
+        "frex_words": [
+          {
+            "word": "destinations",
+            "probability": 0.00354687777607204
+          },
+          {
+            "word": "travelers",
+            "probability": 0.005076036069983436
+          },
+          {
+            "word": "ciie",
+            "probability": 0.0027566450834972398
+          },
+          {
+            "word": "expo",
+            "probability": 0.005751193913717333
+          },
+          {
+            "word": "tourism",
+            "probability": 0.02179262548103156
+          },
+          {
+            "word": "travel",
+            "probability": 0.01505127588477705
+          },
+          {
+            "word": "visa",
+            "probability": 0.0030225069526623755
+          },
+          {
+            "word": "thailand",
+            "probability": 0.0037927087701927135
+          },
+          {
+            "word": "trips",
+            "probability": 0.003875879289065791
+          },
+          {
+            "word": "hainan",
+            "probability": 0.005885185690191612
+          }
+        ]
       }
     },
     {
@@ -1707,6 +3627,134 @@
       "diagnostics": {
         "semantic_coherence": -67.5268424773142,
         "exclusivity": 9.78788139406381
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "cultural",
+            "probability": 0.025879730109893122
+          },
+          {
+            "word": "culture",
+            "probability": 0.013717055016949108
+          },
+          {
+            "word": "chinese",
+            "probability": 0.01259958429255291
+          },
+          {
+            "word": "museum",
+            "probability": 0.012160511418859075
+          },
+          {
+            "word": "ancient",
+            "probability": 0.012040262263586836
+          },
+          {
+            "word": "heritage",
+            "probability": 0.010855632179583012
+          },
+          {
+            "word": "exhibition",
+            "probability": 0.008704561369085992
+          },
+          {
+            "word": "history",
+            "probability": 0.008659839583166764
+          },
+          {
+            "word": "traditional",
+            "probability": 0.006600016839332947
+          },
+          {
+            "word": "dynasty",
+            "probability": 0.006547927356512285
+          },
+          {
+            "word": "years",
+            "probability": 0.005580212540318707
+          },
+          {
+            "word": "china",
+            "probability": 0.005294675370211122
+          },
+          {
+            "word": "site",
+            "probability": 0.005023083508277925
+          },
+          {
+            "word": "visitors",
+            "probability": 0.00470686703032506
+          },
+          {
+            "word": "historical",
+            "probability": 0.004620569542959367
+          },
+          {
+            "word": "city",
+            "probability": 0.004261890041483099
+          },
+          {
+            "word": "relics",
+            "probability": 0.0038712108080261425
+          },
+          {
+            "word": "century",
+            "probability": 0.0037960189734986974
+          },
+          {
+            "word": "people",
+            "probability": 0.003780015744318835
+          },
+          {
+            "word": "world",
+            "probability": 0.0037354924450234035
+          }
+        ],
+        "top_words_mass": 0.16243515643396442,
+        "other_words_mass": 0.8375648435660356,
+        "frex_words": [
+          {
+            "word": "relics",
+            "probability": 0.0038712108080261425
+          },
+          {
+            "word": "archaeological",
+            "probability": 0.0018756541928367898
+          },
+          {
+            "word": "artifacts",
+            "probability": 0.0017657876560555868
+          },
+          {
+            "word": "museum",
+            "probability": 0.012160511418859075
+          },
+          {
+            "word": "heritage",
+            "probability": 0.010855632179583012
+          },
+          {
+            "word": "museums",
+            "probability": 0.0029773503655510314
+          },
+          {
+            "word": "porcelain",
+            "probability": 0.0016036288734018406
+          },
+          {
+            "word": "ancient",
+            "probability": 0.012040262263586836
+          },
+          {
+            "word": "temple",
+            "probability": 0.0028503750171278135
+          },
+          {
+            "word": "archaeology",
+            "probability": 0.0011076448443758794
+          }
+        ]
       }
     },
     {
@@ -1813,6 +3861,134 @@
       "diagnostics": {
         "semantic_coherence": -69.0521097743406,
         "exclusivity": 9.74555477497016
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "law",
+            "probability": 0.013713991335018999
+          },
+          {
+            "word": "public",
+            "probability": 0.01099943575744621
+          },
+          {
+            "word": "court",
+            "probability": 0.008762038202835625
+          },
+          {
+            "word": "police",
+            "probability": 0.008504353321904804
+          },
+          {
+            "word": "information",
+            "probability": 0.007006967202787533
+          },
+          {
+            "word": "security",
+            "probability": 0.0067486539285280195
+          },
+          {
+            "word": "authorities",
+            "probability": 0.006590271405794407
+          },
+          {
+            "word": "legal",
+            "probability": 0.00632061191682424
+          },
+          {
+            "word": "according",
+            "probability": 0.006289601369038768
+          },
+          {
+            "word": "cases",
+            "probability": 0.006126143982372709
+          },
+          {
+            "word": "case",
+            "probability": 0.005952137700517678
+          },
+          {
+            "word": "online",
+            "probability": 0.005402767655448206
+          },
+          {
+            "word": "ministry",
+            "probability": 0.0053135439241245655
+          },
+          {
+            "word": "people's",
+            "probability": 0.004737719755412828
+          },
+          {
+            "word": "rights",
+            "probability": 0.004717722607383975
+          },
+          {
+            "word": "officials",
+            "probability": 0.004541610619580743
+          },
+          {
+            "word": "investigation",
+            "probability": 0.00440023905341709
+          },
+          {
+            "word": "safety",
+            "probability": 0.004299001069817342
+          },
+          {
+            "word": "year",
+            "probability": 0.004296661834254199
+          },
+          {
+            "word": "protection",
+            "probability": 0.004157457939472193
+          }
+        ],
+        "top_words_mass": 0.12888093058198014,
+        "other_words_mass": 0.8711190694180199,
+        "frex_words": [
+          {
+            "word": "criminal",
+            "probability": 0.003106800372007308
+          },
+          {
+            "word": "fraud",
+            "probability": 0.001801403757567057
+          },
+          {
+            "word": "sentenced",
+            "probability": 0.0011915115408656347
+          },
+          {
+            "word": "prosecutors",
+            "probability": 0.0012094627505193556
+          },
+          {
+            "word": "suspects",
+            "probability": 0.0016319862370125478
+          },
+          {
+            "word": "judicial",
+            "probability": 0.0024026129500748705
+          },
+          {
+            "word": "procuratorate",
+            "probability": 0.0010223213874874376
+          },
+          {
+            "word": "lawyers",
+            "probability": 0.0010178335730087564
+          },
+          {
+            "word": "prison",
+            "probability": 0.0017693246578369764
+          },
+          {
+            "word": "enforcement",
+            "probability": 0.0029321595357849695
+          }
+        ]
       }
     },
     {
@@ -1919,6 +4095,134 @@
       "diagnostics": {
         "semantic_coherence": -72.6539742626185,
         "exclusivity": 9.49049513003868
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "game",
+            "probability": 0.01037544303336205
+          },
+          {
+            "word": "year",
+            "probability": 0.009016539523199661
+          },
+          {
+            "word": "season",
+            "probability": 0.008108217970569443
+          },
+          {
+            "word": "league",
+            "probability": 0.007468632331563236
+          },
+          {
+            "word": "team",
+            "probability": 0.007208051037997041
+          },
+          {
+            "word": "time",
+            "probability": 0.006741266967794273
+          },
+          {
+            "word": "players",
+            "probability": 0.006494024658292886
+          },
+          {
+            "word": "win",
+            "probability": 0.006244823034067989
+          },
+          {
+            "word": "second",
+            "probability": 0.005728682546031954
+          },
+          {
+            "word": "points",
+            "probability": 0.00530896030941664
+          },
+          {
+            "word": "play",
+            "probability": 0.005168056491792879
+          },
+          {
+            "word": "world",
+            "probability": 0.0048971276668222895
+          },
+          {
+            "word": "just",
+            "probability": 0.004885341404450002
+          },
+          {
+            "word": "club",
+            "probability": 0.0047752594485952595
+          },
+          {
+            "word": "it's",
+            "probability": 0.0045471787943855285
+          },
+          {
+            "word": "cup",
+            "probability": 0.004511486746956768
+          },
+          {
+            "word": "player",
+            "probability": 0.004077794863730006
+          },
+          {
+            "word": "open",
+            "probability": 0.0039859938090984585
+          },
+          {
+            "word": "old",
+            "probability": 0.003974596701148881
+          },
+          {
+            "word": "final",
+            "probability": 0.003963449802909113
+          }
+        ],
+        "top_words_mass": 0.11748092714218436,
+        "other_words_mass": 0.8825190728578156,
+        "frex_words": [
+          {
+            "word": "pga",
+            "probability": 0.0014080338431616954
+          },
+          {
+            "word": "djokovic",
+            "probability": 0.0009390723672351883
+          },
+          {
+            "word": "playoff",
+            "probability": 0.0007764300906577353
+          },
+          {
+            "word": "lakers",
+            "probability": 0.0007678094752914387
+          },
+          {
+            "word": "messi",
+            "probability": 0.000715511075402576
+          },
+          {
+            "word": "nba",
+            "probability": 0.003121235696596022
+          },
+          {
+            "word": "wimbledon",
+            "probability": 0.000674132121644355
+          },
+          {
+            "word": "bayern",
+            "probability": 0.0006729827062621818
+          },
+          {
+            "word": "chelsea",
+            "probability": 0.0006522932293830715
+          },
+          {
+            "word": "striker",
+            "probability": 0.0006517185216919853
+          }
+        ]
       }
     },
     {
@@ -2027,6 +4331,134 @@
       "diagnostics": {
         "semantic_coherence": -44.476644830101,
         "exclusivity": 9.52849718847393
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "china",
+            "probability": 0.017972090146911396
+          },
+          {
+            "word": "market",
+            "probability": 0.016766495041576103
+          },
+          {
+            "word": "year",
+            "probability": 0.014189213116977233
+          },
+          {
+            "word": "company",
+            "probability": 0.013605238161409476
+          },
+          {
+            "word": "chinese",
+            "probability": 0.013457978034614916
+          },
+          {
+            "word": "sales",
+            "probability": 0.012109402604480514
+          },
+          {
+            "word": "new",
+            "probability": 0.010921396329603133
+          },
+          {
+            "word": "percent",
+            "probability": 0.010886926398467504
+          },
+          {
+            "word": "million",
+            "probability": 0.008901698391976
+          },
+          {
+            "word": "products",
+            "probability": 0.008700134791004467
+          },
+          {
+            "word": "online",
+            "probability": 0.008105604256960058
+          },
+          {
+            "word": "vehicles",
+            "probability": 0.007813828847007188
+          },
+          {
+            "word": "consumers",
+            "probability": 0.007589233133624337
+          },
+          {
+            "word": "brands",
+            "probability": 0.006435385107223407
+          },
+          {
+            "word": "brand",
+            "probability": 0.006117357366030808
+          },
+          {
+            "word": "yuan",
+            "probability": 0.0058143637487364196
+          },
+          {
+            "word": "car",
+            "probability": 0.005687328775734092
+          },
+          {
+            "word": "billion",
+            "probability": 0.005484093103008027
+          },
+          {
+            "word": "electric",
+            "probability": 0.005483767894532997
+          },
+          {
+            "word": "customers",
+            "probability": 0.005409810887085092
+          }
+        ],
+        "top_words_mass": 0.19145134613696316,
+        "other_words_mass": 0.8085486538630369,
+        "frex_words": [
+          {
+            "word": "volkswagen",
+            "probability": 0.0013501919013820805
+          },
+          {
+            "word": "carmaker",
+            "probability": 0.0012195505851392433
+          },
+          {
+            "word": "brands",
+            "probability": 0.006435385107223407
+          },
+          {
+            "word": "carmakers",
+            "probability": 0.001060418343545576
+          },
+          {
+            "word": "auto",
+            "probability": 0.003200450080589995
+          },
+          {
+            "word": "automaker",
+            "probability": 0.0008714053753644506
+          },
+          {
+            "word": "audi",
+            "probability": 0.000846041502796028
+          },
+          {
+            "word": "bmw",
+            "probability": 0.0021297198767157148
+          },
+          {
+            "word": "automakers",
+            "probability": 0.0009627848066725957
+          },
+          {
+            "word": "tmall",
+            "probability": 0.000692468466148864
+          }
+        ]
       }
     },
     {
@@ -2133,6 +4565,134 @@
       "diagnostics": {
         "semantic_coherence": -107.60519680645,
         "exclusivity": 9.73928590290868
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "people",
+            "probability": 0.012003513930467441
+          },
+          {
+            "word": "russian",
+            "probability": 0.007955492005467048
+          },
+          {
+            "word": "russia",
+            "probability": 0.007550663299779263
+          },
+          {
+            "word": "killed",
+            "probability": 0.006047815498019279
+          },
+          {
+            "word": "israel",
+            "probability": 0.005741785632529561
+          },
+          {
+            "word": "monday",
+            "probability": 0.005247679416424738
+          },
+          {
+            "word": "sunday",
+            "probability": 0.0050865988593792365
+          },
+          {
+            "word": "police",
+            "probability": 0.004902415685320289
+          },
+          {
+            "word": "military",
+            "probability": 0.004811232296604043
+          },
+          {
+            "word": "iran",
+            "probability": 0.004770939127737859
+          },
+          {
+            "word": "xinhua",
+            "probability": 0.004658638660803222
+          },
+          {
+            "word": "state",
+            "probability": 0.004459247393113286
+          },
+          {
+            "word": "ukraine",
+            "probability": 0.004435459542999235
+          },
+          {
+            "word": "gaza",
+            "probability": 0.004326940801613765
+          },
+          {
+            "word": "tuesday",
+            "probability": 0.004241888759245936
+          },
+          {
+            "word": "attack",
+            "probability": 0.004041646932838327
+          },
+          {
+            "word": "united",
+            "probability": 0.00403136703068728
+          },
+          {
+            "word": "conflict",
+            "probability": 0.004028931844415933
+          },
+          {
+            "word": "israeli",
+            "probability": 0.003978817613919165
+          },
+          {
+            "word": "saturday",
+            "probability": 0.003884299790939591
+          }
+        ],
+        "top_words_mass": 0.1062053741223045,
+        "other_words_mass": 0.8937946258776955,
+        "frex_words": [
+          {
+            "word": "gaza",
+            "probability": 0.004326940801613765
+          },
+          {
+            "word": "israeli",
+            "probability": 0.003978817613919165
+          },
+          {
+            "word": "palestinian",
+            "probability": 0.0026018938786906034
+          },
+          {
+            "word": "hamas",
+            "probability": 0.0019517317893289496
+          },
+          {
+            "word": "syrian",
+            "probability": 0.0015120627902012412
+          },
+          {
+            "word": "israel's",
+            "probability": 0.0013868879051804636
+          },
+          {
+            "word": "taliban",
+            "probability": 0.0013513905497268097
+          },
+          {
+            "word": "afghan",
+            "probability": 0.0012947193331253627
+          },
+          {
+            "word": "iran's",
+            "probability": 0.0012673178657576307
+          },
+          {
+            "word": "israel",
+            "probability": 0.005741785632529561
+          }
+        ]
       }
     },
     {
@@ -2239,6 +4799,134 @@
       "diagnostics": {
         "semantic_coherence": -44.600517063747,
         "exclusivity": 9.42921167177465
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "china",
+            "probability": 0.029430800145352383
+          },
+          {
+            "word": "trade",
+            "probability": 0.01676276279564414
+          },
+          {
+            "word": "countries",
+            "probability": 0.013674563834076314
+          },
+          {
+            "word": "global",
+            "probability": 0.009112081456101572
+          },
+          {
+            "word": "international",
+            "probability": 0.008510682307735879
+          },
+          {
+            "word": "united",
+            "probability": 0.008244573466543304
+          },
+          {
+            "word": "states",
+            "probability": 0.007989987183875797
+          },
+          {
+            "word": "security",
+            "probability": 0.00789597315036045
+          },
+          {
+            "word": "world",
+            "probability": 0.007858837615395511
+          },
+          {
+            "word": "chinese",
+            "probability": 0.006187039392724566
+          },
+          {
+            "word": "economic",
+            "probability": 0.006115425326281064
+          },
+          {
+            "word": "washington",
+            "probability": 0.005498866776962876
+          },
+          {
+            "word": "tariffs",
+            "probability": 0.00549354473106414
+          },
+          {
+            "word": "relations",
+            "probability": 0.0054732958380602145
+          },
+          {
+            "word": "foreign",
+            "probability": 0.00509274273349385
+          },
+          {
+            "word": "administration",
+            "probability": 0.004262186339811575
+          },
+          {
+            "word": "nuclear",
+            "probability": 0.004127741883888983
+          },
+          {
+            "word": "interests",
+            "probability": 0.00410100368647779
+          },
+          {
+            "word": "policy",
+            "probability": 0.0040598652595015
+          },
+          {
+            "word": "war",
+            "probability": 0.004008280609752043
+          }
+        ],
+        "top_words_mass": 0.16390025453310395,
+        "other_words_mass": 0.836099745466896,
+        "frex_words": [
+          {
+            "word": "tariffs",
+            "probability": 0.00549354473106414
+          },
+          {
+            "word": "dprk",
+            "probability": 0.002194802976631929
+          },
+          {
+            "word": "tariff",
+            "probability": 0.0026439030258100537
+          },
+          {
+            "word": "rok",
+            "probability": 0.0024247665679007317
+          },
+          {
+            "word": "wto",
+            "probability": 0.0013960553278572578
+          },
+          {
+            "word": "pyongyang",
+            "probability": 0.0010394924749367153
+          },
+          {
+            "word": "sanctions",
+            "probability": 0.0030559955891814143
+          },
+          {
+            "word": "washington's",
+            "probability": 0.001245741699094693
+          },
+          {
+            "word": "geopolitical",
+            "probability": 0.0015230344762653457
+          },
+          {
+            "word": "unilateral",
+            "probability": 0.0009781045669723504
+          }
+        ]
       }
     },
     {
@@ -2345,6 +5033,134 @@
       "diagnostics": {
         "semantic_coherence": -92.4635170430543,
         "exclusivity": 9.30449031265758
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "chinese",
+            "probability": 0.01813377231607272
+          },
+          {
+            "word": "art",
+            "probability": 0.013049791309419332
+          },
+          {
+            "word": "music",
+            "probability": 0.010904429147432353
+          },
+          {
+            "word": "china",
+            "probability": 0.008282260111586242
+          },
+          {
+            "word": "film",
+            "probability": 0.007261918559671326
+          },
+          {
+            "word": "beijing",
+            "probability": 0.007098628198071855
+          },
+          {
+            "word": "new",
+            "probability": 0.006325459632595047
+          },
+          {
+            "word": "shanghai",
+            "probability": 0.00558398510420707
+          },
+          {
+            "word": "arts",
+            "probability": 0.004813869493874633
+          },
+          {
+            "word": "works",
+            "probability": 0.004811700112287342
+          },
+          {
+            "word": "opera",
+            "probability": 0.004745201545875
+          },
+          {
+            "word": "year",
+            "probability": 0.004712501428470432
+          },
+          {
+            "word": "festival",
+            "probability": 0.004406094382396056
+          },
+          {
+            "word": "dance",
+            "probability": 0.00417464685024425
+          },
+          {
+            "word": "young",
+            "probability": 0.0038600813176802662
+          },
+          {
+            "word": "theater",
+            "probability": 0.0037427961613329614
+          },
+          {
+            "word": "artists",
+            "probability": 0.003602906119646205
+          },
+          {
+            "word": "director",
+            "probability": 0.003582589748133127
+          },
+          {
+            "word": "culture",
+            "probability": 0.0033733933086007536
+          },
+          {
+            "word": "series",
+            "probability": 0.0033170262445418822
+          }
+        ],
+        "top_words_mass": 0.12578305109213886,
+        "other_words_mass": 0.8742169489078612,
+        "frex_words": [
+          {
+            "word": "opera",
+            "probability": 0.004745201545875
+          },
+          {
+            "word": "artists",
+            "probability": 0.003602906119646205
+          },
+          {
+            "word": "musical",
+            "probability": 0.0024397083373034296
+          },
+          {
+            "word": "orchestra",
+            "probability": 0.0023135607846155623
+          },
+          {
+            "word": "artist",
+            "probability": 0.0021192055435557667
+          },
+          {
+            "word": "musicians",
+            "probability": 0.0014096255596865153
+          },
+          {
+            "word": "music",
+            "probability": 0.010904429147432353
+          },
+          {
+            "word": "album",
+            "probability": 0.0012339724267287002
+          },
+          {
+            "word": "ballet",
+            "probability": 0.0011771326864187602
+          },
+          {
+            "word": "film",
+            "probability": 0.007261918559671326
+          }
+        ]
       }
     },
     {
@@ -2453,6 +5269,134 @@
       "diagnostics": {
         "semantic_coherence": -91.9125787238837,
         "exclusivity": 9.70951034635184
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "sports",
+            "probability": 0.021921881959643032
+          },
+          {
+            "word": "games",
+            "probability": 0.019039845893380637
+          },
+          {
+            "word": "team",
+            "probability": 0.013686723431347988
+          },
+          {
+            "word": "world",
+            "probability": 0.013053137197113648
+          },
+          {
+            "word": "china",
+            "probability": 0.01280593843923498
+          },
+          {
+            "word": "chinese",
+            "probability": 0.012650258181242859
+          },
+          {
+            "word": "winter",
+            "probability": 0.012566493344955297
+          },
+          {
+            "word": "olympic",
+            "probability": 0.010412568830251026
+          },
+          {
+            "word": "beijing",
+            "probability": 0.008860737368199001
+          },
+          {
+            "word": "olympics",
+            "probability": 0.008750679689769288
+          },
+          {
+            "word": "event",
+            "probability": 0.008534928649930284
+          },
+          {
+            "word": "gold",
+            "probability": 0.007610555131575619
+          },
+          {
+            "word": "events",
+            "probability": 0.007170685581882129
+          },
+          {
+            "word": "national",
+            "probability": 0.006741294604922876
+          },
+          {
+            "word": "training",
+            "probability": 0.006642360334529251
+          },
+          {
+            "word": "year",
+            "probability": 0.0065505700466231154
+          },
+          {
+            "word": "china's",
+            "probability": 0.006523703114937856
+          },
+          {
+            "word": "sport",
+            "probability": 0.006409511286076534
+          },
+          {
+            "word": "ice",
+            "probability": 0.006125829687425872
+          },
+          {
+            "word": "competition",
+            "probability": 0.006108564274505097
+          }
+        ],
+        "top_words_mass": 0.2021662670475464,
+        "other_words_mass": 0.7978337329524536,
+        "frex_words": [
+          {
+            "word": "olympics",
+            "probability": 0.008750679689769288
+          },
+          {
+            "word": "athletes",
+            "probability": 0.0057637054085621755
+          },
+          {
+            "word": "olympic",
+            "probability": 0.010412568830251026
+          },
+          {
+            "word": "sports",
+            "probability": 0.021921881959643032
+          },
+          {
+            "word": "skating",
+            "probability": 0.0016197021918469663
+          },
+          {
+            "word": "medal",
+            "probability": 0.0033804885065618086
+          },
+          {
+            "word": "skiing",
+            "probability": 0.002287777476784699
+          },
+          {
+            "word": "ski",
+            "probability": 0.0030139450499636726
+          },
+          {
+            "word": "medals",
+            "probability": 0.001916394010931434
+          },
+          {
+            "word": "xiaochen",
+            "probability": 0.0011535709888986936
+          }
+        ]
       }
     },
     {
@@ -2559,6 +5503,134 @@
       "diagnostics": {
         "semantic_coherence": -56.5927252795537,
         "exclusivity": 9.8013428850177
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "technology",
+            "probability": 0.019523341446316397
+          },
+          {
+            "word": "development",
+            "probability": 0.019055224573945626
+          },
+          {
+            "word": "innovation",
+            "probability": 0.014042039893124678
+          },
+          {
+            "word": "china",
+            "probability": 0.013065958104261465
+          },
+          {
+            "word": "industry",
+            "probability": 0.012279014284089345
+          },
+          {
+            "word": "new",
+            "probability": 0.011810153713517922
+          },
+          {
+            "word": "digital",
+            "probability": 0.010623231578192087
+          },
+          {
+            "word": "industrial",
+            "probability": 0.009165022782172003
+          },
+          {
+            "word": "research",
+            "probability": 0.009081398575798875
+          },
+          {
+            "word": "data",
+            "probability": 0.00866276988682101
+          },
+          {
+            "word": "technologies",
+            "probability": 0.008534217127520198
+          },
+          {
+            "word": "high",
+            "probability": 0.00831232048138714
+          },
+          {
+            "word": "china's",
+            "probability": 0.007962733469698767
+          },
+          {
+            "word": "global",
+            "probability": 0.007894629015421262
+          },
+          {
+            "word": "companies",
+            "probability": 0.00762532780725753
+          },
+          {
+            "word": "manufacturing",
+            "probability": 0.006957073373349667
+          },
+          {
+            "word": "quality",
+            "probability": 0.0060088082077910015
+          },
+          {
+            "word": "tech",
+            "probability": 0.005956130202038149
+          },
+          {
+            "word": "industries",
+            "probability": 0.005626472586933107
+          },
+          {
+            "word": "technological",
+            "probability": 0.005597711226931588
+          }
+        ],
+        "top_words_mass": 0.19778357833656782,
+        "other_words_mass": 0.8022164216634322,
+        "frex_words": [
+          {
+            "word": "innovation",
+            "probability": 0.014042039893124678
+          },
+          {
+            "word": "digital",
+            "probability": 0.010623231578192087
+          },
+          {
+            "word": "computing",
+            "probability": 0.0018027528415660782
+          },
+          {
+            "word": "technological",
+            "probability": 0.005597711226931588
+          },
+          {
+            "word": "intelligent",
+            "probability": 0.003345464639234588
+          },
+          {
+            "word": "tech",
+            "probability": 0.005956130202038149
+          },
+          {
+            "word": "robots",
+            "probability": 0.00166243705129501
+          },
+          {
+            "word": "artificial",
+            "probability": 0.003406452613456934
+          },
+          {
+            "word": "technologies",
+            "probability": 0.008534217127520198
+          },
+          {
+            "word": "cloud",
+            "probability": 0.0020264929161828713
+          }
+        ]
       }
     },
     {
@@ -2665,6 +5737,134 @@
       "diagnostics": {
         "semantic_coherence": -88.6719011225262,
         "exclusivity": 9.64796801384283
+      },
+      "word_distribution": {
+        "top_words": [
+          {
+            "word": "president",
+            "probability": 0.012631935317927875
+          },
+          {
+            "word": "new",
+            "probability": 0.011056852411379771
+          },
+          {
+            "word": "european",
+            "probability": 0.010559481872780324
+          },
+          {
+            "word": "united",
+            "probability": 0.008208368123305361
+          },
+          {
+            "word": "states",
+            "probability": 0.008202028753316229
+          },
+          {
+            "word": "government",
+            "probability": 0.007811133780142785
+          },
+          {
+            "word": "minister",
+            "probability": 0.007777243280813324
+          },
+          {
+            "word": "trump",
+            "probability": 0.0071076078110300575
+          },
+          {
+            "word": "prime",
+            "probability": 0.005779436145394577
+          },
+          {
+            "word": "election",
+            "probability": 0.005365292206317285
+          },
+          {
+            "word": "france",
+            "probability": 0.0053136304218634215
+          },
+          {
+            "word": "london",
+            "probability": 0.005263191099140546
+          },
+          {
+            "word": "house",
+            "probability": 0.005144706463547617
+          },
+          {
+            "word": "york",
+            "probability": 0.005112282248422198
+          },
+          {
+            "word": "british",
+            "probability": 0.005052339928422124
+          },
+          {
+            "word": "india",
+            "probability": 0.00492590394683323
+          },
+          {
+            "word": "party",
+            "probability": 0.004807699067797228
+          },
+          {
+            "word": "germany",
+            "probability": 0.004780807379038445
+          },
+          {
+            "word": "europe",
+            "probability": 0.004662119151002173
+          },
+          {
+            "word": "state",
+            "probability": 0.0045293457292393405
+          }
+        ],
+        "top_words_mass": 0.13409140513771392,
+        "other_words_mass": 0.8659085948622861,
+        "frex_words": [
+          {
+            "word": "brexit",
+            "probability": 0.001982899932083784
+          },
+          {
+            "word": "chinadailyuk",
+            "probability": 0.0017156124801416485
+          },
+          {
+            "word": "parliament",
+            "probability": 0.002728255293848665
+          },
+          {
+            "word": "macron",
+            "probability": 0.001679446735311679
+          },
+          {
+            "word": "republican",
+            "probability": 0.0014890114864338348
+          },
+          {
+            "word": "democrats",
+            "probability": 0.0012313305648362972
+          },
+          {
+            "word": "election",
+            "probability": 0.005365292206317285
+          },
+          {
+            "word": "vote",
+            "probability": 0.002617628912427967
+          },
+          {
+            "word": "voters",
+            "probability": 0.0012837269632130874
+          },
+          {
+            "word": "uk's",
+            "probability": 0.0010041644554175941
+          }
+        ]
       }
     }
   ],
@@ -2680,6 +5880,15 @@
     "retrieved_date": "2026-11-28",
     "source_sha256": "111507810210f4374cd48825ade9815d4d6a9074a90034f950da36648fe46c0f",
     "interpretation": "Estimated topic mixtures of modeled ProQuest article versions, not classification confidence. Public web versions may differ. Topic names are provisional interpretations added after fitting.",
-    "keywords": "Ranked words from the fitted topic distributions, shared across articles. FREX balances frequency and exclusivity. Keywords are not article-specific word attributions."
+    "keywords": "Ranked words from the fitted topic distributions, shared across articles. FREX balances frequency and exclusivity. Keywords are not article-specific word attributions.",
+    "vocabulary_size": 30000,
+    "word_probability_export": {
+      "source_sha256": "63a7692ee498a4d76d9ceed7d33c790ef9102dcfd5c8861ed6b51b9915eb914a",
+      "distribution": "P(word | topic)",
+      "top_n": 20,
+      "shared_across_articles": true,
+      "interpretation": "Probabilities over the full fitted vocabulary. The top 20 are not renormalized; other_words_mass is the remainder.",
+      "source": "exp(stm_model_provisional.rds$beta$logbeta[[1]])"
+    }
   }
 }

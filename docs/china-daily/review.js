@@ -66,7 +66,7 @@ async function load() {
   statusElement.textContent = 'Loading topics…';
   retry.hidden = true;
   try {
-    const response = await fetch('articles.json?v=4');
+    const response = await fetch('articles.json?v=5');
     if (!response.ok) throw Error('The China Daily topics could not be loaded.');
     catalog = await response.json();
     filter.replaceChildren(new Option('All topics', ''), ...catalog.topics.map(topic => new Option(topic.id + '. ' + topic.label, topic.id)));

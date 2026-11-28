@@ -24,3 +24,16 @@
 .model-explanation { max-width: 800px; font-size: 13px; line-height: 1.65; color: var(--muted); margin: 0 0 24px; }
 .model-explanation summary { cursor: pointer; color: var(--teal); }
 .model-download { font-size: 12px; display: inline-block; margin: 0 0 24px; }
+.article-topic-words { margin: 22px 0; padding-top: 18px; border-top: 1px solid var(--line); }
+.word-topic-select { display: grid; gap: 9px; font-size: 14px; font-weight: 650; }
+.word-topic-select select { width: 100%; min-width: 0; max-width: 100%; font-size: 12px; text-overflow: ellipsis; }
+.word-table-scroll { max-height: 300px; overflow: auto; border: 1px solid var(--line); border-radius: 6px; background: #f8fbf9; }
+.word-table-scroll:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.word-probability-table { width: 100%; border-collapse: collapse; font-size: 12px; line-height: 1.5; }
+.word-probability-table caption { text-align: left; font-size: 12px; padding: 12px; color: var(--muted); }
+.word-probability-table th, .word-probability-table td { padding: 7px 12px; border-bottom: 1px solid var(--line); }
+.word-probability-table th { text-align: left; font-weight: 400; }
+.word-probability-table thead th { font-weight: 650; position: sticky; top: 0; background: #edf3ef; }
+.word-probability-table td, .word-probability-table th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.word-mass { font-size: 12px; line-height: 1.6; margin: 10px 0 0; color: var(--teal); }
+.word-probabilities .keyword-preview { font-size: 12px; line-height: 1.6; }

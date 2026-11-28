@@ -35,7 +35,7 @@ function dateLabel(value) {
 }
 
 async function loadChinaDailyReference() {
-  const response = await fetch('../china-daily/articles.json?v=4');
+  const response = await fetch('../china-daily/articles.json?v=5');
   if (!response.ok) throw Error('The China Daily review could not be loaded.');
   const catalog = await response.json();
   const topic = catalog.topics.find(item => item.articles.some(article => article.id === params.get('id')));
@@ -64,10 +64,10 @@ async function loadChinaDailyReference() {
     : 'Read the original China Daily article to review this provisional topic label.';
   const modelDetails = $('topic-model-details');
   const modelHeading = document.createElement('h2');
-  modelHeading.textContent = 'Article topic mixture';
+  modelHeading.textContent = 'Topics and their defining words';
   const help = document.createElement('p');
   help.className = 'topic-help';
-  help.textContent = 'Saved weights from the original 25-topic STM. They estimate the topic mixture of the modeled ProQuest version, not classification confidence. The public web version may differ.';
+  help.textContent = 'A topic is a probability distribution over words. Inspect those probabilities below, starting with this article’s leading topic. Word probabilities define the topic across all articles; the article’s topic weights show how much of each topic the model assigns to this article.';
   const wordsHeading = document.createElement('h2');
   wordsHeading.textContent = 'Keywords for review topic ' + topic.id;
   modelDetails.replaceChildren(modelHeading, help, ChinaDailyTopics.mixture(catalog, article, topic, true), wordsHeading, ChinaDailyTopics.keywords(topic));
