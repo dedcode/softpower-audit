@@ -50,7 +50,8 @@ async function loadChinaDailyReference() {
   $('title').textContent = article.title;
   document.title = article.title + ' · China Daily topic review';
   $('original').href = original;
-  $('original').textContent = 'Read article on ProQuest ↗';
+  const proquest = new URL(original).hostname.endsWith('.proquest.com');
+  $('original').textContent = proquest ? 'Read article on ProQuest ↗' : 'Read on China Daily ↗';
   const topicLink = document.createElement('a');
   const topicURL = new URL('../china-daily/', location.href);
   topicURL.searchParams.set('topic', topic.id);
@@ -59,7 +60,9 @@ async function loadChinaDailyReference() {
   $('topic-reference').replaceChildren(topicLink);
   $('topic-reference').hidden = false;
   $('text').classList.add('reference-text');
-  $('text').textContent = 'Open the source article to review this provisional topic label. ProQuest may require institutional sign-in.';
+  $('text').textContent = proquest
+    ? 'A public China Daily link has not been verified for this article. The ProQuest copy may require institutional sign-in.'
+    : 'Read the original China Daily article to review this provisional topic label.';
 }
 
 async function loadDownloadedArticle() {

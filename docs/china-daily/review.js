@@ -31,7 +31,14 @@ function renderTopics() {
       date.textContent = new Date(article.date + 'T00:00:00Z').toLocaleDateString('en-GB', {
         day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
       });
-      card.append(date, title);
+      const source = document.createElement('a');
+      source.className = 'source-link';
+      source.href = article.url;
+      source.target = '_blank';
+      source.rel = 'noopener noreferrer';
+      source.textContent = new URL(article.url).hostname.endsWith('.proquest.com')
+        ? 'ProQuest · sign-in ↗' : 'Read on China Daily ↗';
+      card.append(date, title, source);
       articles.append(card);
     }
     section.append(heading, articles);
