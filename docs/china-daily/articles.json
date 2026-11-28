@@ -13,15 +13,103 @@
           "id": "2859288390",
           "title": "Easing steps to offset slump in real estate",
           "date": "2023-09-01",
-          "url": "https://www.chinadailyhk.com/hk/article/348891"
+          "url": "https://www.chinadailyhk.com/hk/article/348891",
+          "model_doc_id": "2859288390",
+          "topic_weights": [
+            0.97899503,
+            0.0003905645,
+            0.00097779511,
+            4.3382286e-05,
+            0.0013579592,
+            0.0013968189,
+            0.0009163908,
+            0.00014155165,
+            0.00077451661,
+            3.727404e-05,
+            0.0051046042,
+            0.0035344854,
+            0.00092084694,
+            0.00018586245,
+            0.00089347572,
+            1.6737113e-05,
+            0.00028492932,
+            3.2406522e-05,
+            0.00098841195,
+            6.8757174e-05,
+            0.00051751453,
+            1.4845092e-05,
+            7.3278949e-05,
+            0.0019277923,
+            0.00040479482
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "3078073482",
           "title": "CPI heralds modest price rises in H2",
           "date": "2024-07-11",
-          "url": "https://www.chinadaily.com.cn/a/202407/11/WS668f1941a31095c51c50d796.html"
+          "url": "https://www.chinadaily.com.cn/a/202407/11/WS668f1941a31095c51c50d796.html",
+          "model_doc_id": "3078073482",
+          "topic_weights": [
+            0.97627568,
+            0.00053832564,
+            0.0034479517,
+            6.6836918e-05,
+            0.00087190315,
+            0.0008921586,
+            0.00041875269,
+            7.9082965e-05,
+            0.0020848163,
+            3.3700035e-05,
+            0.0068464056,
+            0.00031199557,
+            0.00062165793,
+            0.00016141385,
+            0.00093022711,
+            1.3925195e-05,
+            0.00017983477,
+            2.5979318e-05,
+            0.0015671978,
+            7.8000929e-05,
+            0.001330029,
+            5.6919985e-06,
+            4.9191465e-05,
+            0.0027299842,
+            0.00043927043
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "percent",
+          "year",
+          "growth",
+          "economic",
+          "china's",
+          "economy",
+          "china",
+          "rate",
+          "policy",
+          "market"
+        ],
+        "frex": [
+          "fiscal",
+          "monetary",
+          "gdp",
+          "rate",
+          "tax",
+          "rates",
+          "percentage",
+          "inflation",
+          "trillion",
+          "growth"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -44.7468447796862,
+        "exclusivity": 9.7655779916063
+      }
     },
     {
       "id": 2,
@@ -31,15 +119,103 @@
           "id": "2712063773",
           "title": "China, AU pledge to enhance relations",
           "date": "2022-09-10",
-          "url": "https://www.chinadaily.com.cn/a/202209/10/WS631bd0aba310fd2b29e76f5f.html"
+          "url": "https://www.chinadaily.com.cn/a/202209/10/WS631bd0aba310fd2b29e76f5f.html",
+          "model_doc_id": "2712063773",
+          "topic_weights": [
+            0.0003337797,
+            0.98722202,
+            0.00027758835,
+            0.00010450896,
+            0.0021019431,
+            0.00063477212,
+            0.00022110996,
+            1.0433762e-05,
+            0.00043131909,
+            0.0004777649,
+            0.00042700878,
+            0.00038273999,
+            0.00046931562,
+            0.00011042022,
+            0.0012098147,
+            0.00024519677,
+            1.4337815e-05,
+            4.1212341e-05,
+            3.6042973e-05,
+            0.00029632761,
+            0.002602662,
+            0.00010585755,
+            0.0001730418,
+            0.0013723185,
+            0.00069844723
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "3231703649",
           "title": "Xi, Mauritanian president exchange greetings on ties",
           "date": "2025-07-21",
-          "url": "https://www.chinadaily.com.cn/a/202507/21/WS687d7c08a310ad07b5d90e55.html"
+          "url": "https://www.chinadaily.com.cn/a/202507/21/WS687d7c08a310ad07b5d90e55.html",
+          "model_doc_id": "3231703649",
+          "topic_weights": [
+            0.00039620005,
+            0.98465317,
+            0.00025990207,
+            0.00012306783,
+            0.0020677939,
+            0.00064612547,
+            0.00012471984,
+            1.424838e-05,
+            0.00046227712,
+            0.0005274521,
+            0.00039689025,
+            0.00041734392,
+            0.00043072356,
+            0.00014110254,
+            0.0015105252,
+            0.0004821269,
+            1.4565714e-05,
+            4.7650308e-05,
+            5.1072955e-05,
+            0.00028979275,
+            0.0033295541,
+            0.00017847856,
+            0.00016866042,
+            0.0026158739,
+            0.00065067445
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "china",
+          "countries",
+          "cooperation",
+          "development",
+          "global",
+          "international",
+          "world",
+          "chinese",
+          "economic",
+          "china's"
+        ],
+        "frex": [
+          "africa",
+          "cooperation",
+          "brics",
+          "belt",
+          "bri",
+          "initiative",
+          "asean",
+          "forum",
+          "sco",
+          "mutual"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -28.7208723402557,
+        "exclusivity": 9.7528457604376
+      }
     },
     {
       "id": 3,
@@ -49,15 +225,103 @@
           "id": "2097152118",
           "title": "Alternatives abound as US soybean price rises",
           "date": "2018-08-31",
-          "url": "https://www.chinadaily.com.cn/a/201808/31/WS5b889aa0a310add14f388ccb.html"
+          "url": "https://www.chinadaily.com.cn/a/201808/31/WS5b889aa0a310add14f388ccb.html",
+          "model_doc_id": "2097152118",
+          "topic_weights": [
+            0.026068872,
+            0.0039225738,
+            0.91436851,
+            0.00079018663,
+            0.0012797605,
+            0.0025056826,
+            0.00094217726,
+            0.00075090834,
+            0.007806784,
+            0.00045600755,
+            0.0041318815,
+            0.00037025448,
+            0.0012275107,
+            0.001474096,
+            0.00096777081,
+            0.00019337928,
+            0.0008695898,
+            2.707784e-05,
+            0.0025743409,
+            0.00068843714,
+            0.022230135,
+            2.2791708e-05,
+            4.8944214e-05,
+            0.0050564893,
+            0.0012258595
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2592605450",
           "title": "Experts: Shale oil discovery in Shandong will boost output",
           "date": "2021-11-04",
-          "url": "https://www.chinadaily.com.cn/a/202111/04/WS61833676a310cdd39bc73376.html"
+          "url": "https://www.chinadaily.com.cn/a/202111/04/WS61833676a310cdd39bc73376.html",
+          "model_doc_id": "2592605450",
+          "topic_weights": [
+            0.013354803,
+            0.006453766,
+            0.86950898,
+            0.0022483328,
+            0.0043802401,
+            0.0010282965,
+            0.0021798979,
+            0.00050325261,
+            0.031987332,
+            0.00019702283,
+            0.0044088843,
+            0.00059260172,
+            0.0078400029,
+            0.003345838,
+            0.0013750951,
+            0.00061972887,
+            0.00052746368,
+            9.7329885e-06,
+            0.0029264942,
+            0.0002743513,
+            0.0017842349,
+            4.0549243e-05,
+            0.00012201715,
+            0.04397326,
+            0.00031782262
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "production",
+          "products",
+          "food",
+          "china",
+          "oil",
+          "agricultural",
+          "million",
+          "industry",
+          "year",
+          "company"
+        ],
+        "frex": [
+          "crude",
+          "grain",
+          "dairy",
+          "oil",
+          "agricultural",
+          "steel",
+          "lng",
+          "machinery",
+          "ore",
+          "raw"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -67.6005597807958,
+        "exclusivity": 9.73783668032472
+      }
     },
     {
       "id": 4,
@@ -67,15 +331,103 @@
           "id": "2467219747",
           "title": "Lunar orbiter prepares for rendezvous",
           "date": "2020-12-05",
-          "url": "https://www.chinadaily.com.cn/a/202012/05/WS5fcac9a8a31024ad0ba99e9b.html"
+          "url": "https://www.chinadaily.com.cn/a/202012/05/WS5fcac9a8a31024ad0ba99e9b.html",
+          "model_doc_id": "2467219747",
+          "topic_weights": [
+            0.00012581029,
+            0.00021654708,
+            0.0003270845,
+            0.98691106,
+            0.00018852789,
+            0.0013377118,
+            0.0012909799,
+            0.0003473293,
+            0.00085670076,
+            0.00087423826,
+            6.0813043e-05,
+            0.00017425582,
+            0.0017263588,
+            0.00053500268,
+            0.00068583275,
+            0.00030290539,
+            0.00043467074,
+            0.00016312402,
+            0.00031880333,
+            0.0011992489,
+            0.00017336916,
+            9.3634349e-05,
+            0.00022918655,
+            0.0010053253,
+            0.00042145987
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2665878107",
           "title": "New cargo spacecraft being built",
           "date": "2022-05-19",
-          "url": "https://www.chinadaily.com.cn/a/202205/19/WS6285a5f7a310fd2b29e5db44.html"
+          "url": "https://www.chinadaily.com.cn/a/202205/19/WS6285a5f7a310fd2b29e5db44.html",
+          "model_doc_id": "2665878107",
+          "topic_weights": [
+            0.00020719921,
+            0.00046029277,
+            0.00054204697,
+            0.98469019,
+            0.00023878021,
+            0.0011688571,
+            0.00047217673,
+            0.00030496658,
+            0.0014607748,
+            0.00083778775,
+            9.138936e-05,
+            0.00020645886,
+            0.0025665453,
+            0.00049230637,
+            0.001078902,
+            0.00041564036,
+            0.00028396797,
+            0.00017185233,
+            0.00038962133,
+            0.0011414597,
+            0.00019819157,
+            0.0001108397,
+            0.00036470935,
+            0.0017367076,
+            0.0003683535
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "space",
+          "china",
+          "air",
+          "aircraft",
+          "aviation",
+          "flight",
+          "china's",
+          "satellite",
+          "sea",
+          "launch"
+        ],
+        "frex": [
+          "orbit",
+          "aviation",
+          "spacecraft",
+          "satellites",
+          "satellite",
+          "aircraft",
+          "carrier",
+          "astronauts",
+          "manned",
+          "airbus"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -112.019903106435,
+        "exclusivity": 9.7711570690467
+      }
     },
     {
       "id": 5,
@@ -85,15 +437,103 @@
           "id": "2418853198",
           "title": "Xi calls for stronger CPC in the new era",
           "date": "2020-07-01",
-          "url": "https://www.chinadaily.com.cn/a/202007/01/WS5efbbf39a310834817256407.html"
+          "url": "https://www.chinadaily.com.cn/a/202007/01/WS5efbbf39a310834817256407.html",
+          "model_doc_id": "2418853198",
+          "topic_weights": [
+            0.0023240699,
+            0.0020503064,
+            8.4881554e-05,
+            5.9540085e-05,
+            0.98038715,
+            0.00096391386,
+            0.0012996973,
+            3.3971552e-05,
+            0.00027321529,
+            0.00082835188,
+            0.001485771,
+            0.0014833225,
+            0.0012340918,
+            0.00035378817,
+            0.00018085801,
+            0.00013400409,
+            0.0026731505,
+            4.0956911e-06,
+            3.0793934e-05,
+            7.2584342e-05,
+            0.00081545475,
+            7.4232186e-05,
+            8.9371497e-05,
+            0.0028985054,
+            0.000164891
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2787333658",
           "title": "Decision to set up new HK, Macao work office receives wide support",
           "date": "2023-03-17",
-          "url": "https://global.chinadaily.com.cn/a/202303/17/WS641341daa31057c47ebb4ec3.html"
+          "url": "https://global.chinadaily.com.cn/a/202303/17/WS641341daa31057c47ebb4ec3.html",
+          "model_doc_id": "2787333658",
+          "topic_weights": [
+            0.0016790135,
+            0.003996721,
+            0.00011594143,
+            8.6322529e-05,
+            0.97920859,
+            0.00069241476,
+            0.00040459062,
+            3.0393492e-05,
+            0.000494782,
+            0.00087703229,
+            0.0012399228,
+            0.0014863851,
+            0.00181027,
+            0.00037668628,
+            0.0002239731,
+            0.00023192099,
+            0.0016703953,
+            4.302959e-06,
+            2.3388977e-05,
+            7.7529789e-05,
+            0.00064071885,
+            8.8286157e-05,
+            0.00010827128,
+            0.004321469,
+            0.0001106956
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "hong",
+          "national",
+          "kong",
+          "development",
+          "party",
+          "committee",
+          "central",
+          "people's",
+          "people",
+          "government"
+        ],
+        "frex": [
+          "cpc",
+          "communist",
+          "hong",
+          "kong",
+          "committee",
+          "npc",
+          "kong's",
+          "congress",
+          "socialist",
+          "sar"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -53.0318548993361,
+        "exclusivity": 9.87541776915136
+      }
     },
     {
       "id": 6,
@@ -105,15 +545,103 @@
           "date": "2022-12-22",
           "url": "https://www.chinadaily.com.cn/a/202212/22/WS63a3cd46a31057c47eba5acb.html",
           "selection_method": "topic_fit",
-          "replaces_id": "1914907412"
+          "replaces_id": "1914907412",
+          "model_doc_id": "2756408779",
+          "topic_weights": [
+            0.0026332617,
+            0.003538301,
+            0.0012469545,
+            0.031762067,
+            0.0013097889,
+            0.50878245,
+            0.010765719,
+            0.30814025,
+            0.0018291861,
+            0.0036162457,
+            0.00047818746,
+            0.0053049237,
+            0.026059119,
+            0.013678518,
+            0.012800398,
+            0.0072124451,
+            0.0012639132,
+            0.018911801,
+            0.0049929358,
+            0.0026534677,
+            0.0015520005,
+            0.009492334,
+            0.017476557,
+            0.0021199503,
+            0.0023792335
+          ],
+          "model_match_method": "unique_normalized_title_and_date"
         },
         {
           "id": "1985973300",
           "title": "How to judge others (and yourself) less",
           "date": "2018-01-10",
-          "url": "https://www.chinadaily.com.cn/a/201801/10/WS5a555e04a3102e5b17371bb2.html"
+          "url": "https://www.chinadaily.com.cn/a/201801/10/WS5a555e04a3102e5b17371bb2.html",
+          "model_doc_id": "1985973300",
+          "topic_weights": [
+            0.00071600761,
+            0.00070172973,
+            7.6008466e-05,
+            0.0013791805,
+            0.0030641097,
+            0.88835394,
+            0.0015091487,
+            0.0094484659,
+            0.00038071026,
+            0.017235892,
+            0.00040015104,
+            0.013077525,
+            0.00050676928,
+            0.00094621949,
+            0.00012362018,
+            0.00099320617,
+            0.026056975,
+            0.011327559,
+            0.00042593104,
+            0.0059412643,
+            0.0067265872,
+            0.0039959936,
+            0.0013656245,
+            0.00047516089,
+            0.004772211
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "people",
+          "time",
+          "like",
+          "it's",
+          "just",
+          "years",
+          "way",
+          "world",
+          "life",
+          "think"
+        ],
+        "frex": [
+          "thing",
+          "things",
+          "know",
+          "that's",
+          "don't",
+          "actually",
+          "there's",
+          "what's",
+          "isn't",
+          "think"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -53.40973547536,
+        "exclusivity": 9.43781317078357
+      }
     },
     {
       "id": 7,
@@ -123,15 +651,103 @@
           "id": "2461652097",
           "title": "Notice to limit blood from virus patients",
           "date": "2020-11-19",
-          "url": "https://www.chinadaily.com.cn/a/202011/19/WS5fb5c468a31024ad0ba950e2.html"
+          "url": "https://www.chinadaily.com.cn/a/202011/19/WS5fb5c468a31024ad0ba950e2.html",
+          "model_doc_id": "2461652097",
+          "topic_weights": [
+            0.0012072464,
+            0.00037554247,
+            0.00031859212,
+            0.00021360202,
+            0.0012987398,
+            0.0027547802,
+            0.97764337,
+            0.0010205407,
+            0.00017905355,
+            0.00016128605,
+            0.00029193814,
+            0.0064048353,
+            0.0011249223,
+            0.0004393119,
+            0.00038081969,
+            8.6191088e-05,
+            0.0035713145,
+            7.6764176e-05,
+            0.00016859184,
+            0.00055206625,
+            0.00016057047,
+            6.4611319e-05,
+            0.00022285062,
+            0.00079327356,
+            0.000489167
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2651367716",
           "title": "Unvaccinated elderly in greater peril from virus",
           "date": "2022-04-18",
-          "url": "https://www.chinadaily.com.cn/a/202204/18/WS625c9fb3a310fd2b29e5771e.html"
+          "url": "https://www.chinadaily.com.cn/a/202204/18/WS625c9fb3a310fd2b29e5771e.html",
+          "model_doc_id": "2651367716",
+          "topic_weights": [
+            0.011104218,
+            0.00073889364,
+            0.004625068,
+            0.00035334611,
+            0.0011201861,
+            0.0020415068,
+            0.96528971,
+            0.0011248514,
+            0.0010810547,
+            0.00010504847,
+            0.00092754042,
+            0.0019786782,
+            0.0028616039,
+            0.00067799183,
+            0.0009018773,
+            7.0543705e-05,
+            0.0012270195,
+            6.709298e-05,
+            0.00043577098,
+            0.00062546215,
+            0.00028981367,
+            2.1126451e-05,
+            0.00025798686,
+            0.0016338566,
+            0.00043977238
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "health",
+          "medical",
+          "covid",
+          "pandemic",
+          "people",
+          "hospital",
+          "patients",
+          "virus",
+          "control",
+          "coronavirus"
+        ],
+        "frex": [
+          "patients",
+          "virus",
+          "vaccine",
+          "infections",
+          "tcm",
+          "infected",
+          "infection",
+          "doctors",
+          "disease",
+          "vaccination"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -74.6508577761492,
+        "exclusivity": 9.86801133416232
+      }
     },
     {
       "id": 8,
@@ -143,15 +759,103 @@
           "date": "2019-12-20",
           "url": "https://www.chinadaily.com.cn/a/201912/20/WS5dfc360fa310cf3e3557f7dd.html",
           "selection_method": "topic_fit",
-          "replaces_id": "2330473110"
+          "replaces_id": "2330473110",
+          "model_doc_id": "2328411968",
+          "topic_weights": [
+            0.0013773945,
+            0.0010111992,
+            0.013619156,
+            0.0023940639,
+            0.0014306731,
+            0.048142433,
+            0.0029574207,
+            0.78086776,
+            0.021489801,
+            0.002290797,
+            0.00037753189,
+            0.017897014,
+            0.0042102397,
+            0.016128005,
+            0.0019504053,
+            0.010435017,
+            0.002041731,
+            0.0030295376,
+            0.0057462412,
+            0.0025241794,
+            0.00028758112,
+            0.046849832,
+            0.0097137215,
+            0.0012819557,
+            0.0019462883
+          ],
+          "model_match_method": "unique_normalized_title_and_date"
         },
         {
           "id": "2407656853",
           "title": "SUMMERTIME AND THE COOKIN' IS EASY",
           "date": "2020-05-30",
-          "url": "https://www.chinadaily.com.cn/a/202005/30/WS5d3913eba310d83056400ee3.html"
+          "url": "https://www.chinadaily.com.cn/a/202005/30/WS5d3913eba310d83056400ee3.html",
+          "model_doc_id": "2407656853",
+          "topic_weights": [
+            0.00096005393,
+            0.00011879814,
+            0.0060226046,
+            0.00024063161,
+            0.0040435493,
+            0.013743986,
+            0.0027118132,
+            0.9514429,
+            0.00028339829,
+            0.00032240123,
+            0.00034572775,
+            0.0020296311,
+            0.0040359902,
+            0.0047863512,
+            0.0013082305,
+            0.0014463239,
+            0.0012253019,
+            0.0002022418,
+            0.0017425778,
+            0.00028288638,
+            6.8843357e-05,
+            0.0015368386,
+            0.00054875907,
+            0.00031435059,
+            0.00023579977
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "people",
+          "food",
+          "day",
+          "old",
+          "year",
+          "family",
+          "home",
+          "tea",
+          "like",
+          "time"
+        ],
+        "frex": [
+          "restaurant",
+          "dishes",
+          "pet",
+          "dish",
+          "noodles",
+          "dog",
+          "pets",
+          "soup",
+          "sauce",
+          "chef"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -73.9805335451,
+        "exclusivity": 9.11998261582033
+      }
     },
     {
       "id": 9,
@@ -161,15 +865,103 @@
           "id": "2470743417",
           "title": "Methane gas in coal mines to be utilized",
           "date": "2020-12-18",
-          "url": "https://www.chinadaily.com.cn/a/202012/18/WS5fdc0785a31024ad0ba9c93f.html"
+          "url": "https://www.chinadaily.com.cn/a/202012/18/WS5fdc0785a31024ad0ba9c93f.html",
+          "model_doc_id": "2470743417",
+          "topic_weights": [
+            0.01342355,
+            0.0058200439,
+            0.013211242,
+            0.0013106279,
+            0.0027298348,
+            0.0023786975,
+            0.0027707184,
+            0.00015751085,
+            0.9234798,
+            0.00012043825,
+            0.0037151384,
+            0.00035438442,
+            0.0029669777,
+            0.0015589327,
+            0.00046298525,
+            0.00014350681,
+            0.0017773843,
+            4.4958324e-05,
+            0.0046035438,
+            0.00058343227,
+            0.002075207,
+            1.9728677e-05,
+            0.00018383599,
+            0.015015971,
+            0.0010915446
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2508678583",
           "title": "Need to balance use of coal and renewables",
           "date": "2021-04-06",
-          "url": "https://www.chinadaily.com.cn/a/202104/06/WS606ba075a31024ad0bab39e0.html"
+          "url": "https://www.chinadaily.com.cn/a/202104/06/WS606ba075a31024ad0bab39e0.html",
+          "model_doc_id": "2508678583",
+          "topic_weights": [
+            0.01294699,
+            0.001818492,
+            0.0046667354,
+            0.0017194975,
+            0.013569342,
+            0.0056982357,
+            0.0061298469,
+            0.00025233536,
+            0.89508045,
+            0.00051699101,
+            0.0036513801,
+            0.0008713553,
+            0.0039696461,
+            0.0026257657,
+            0.00024299764,
+            0.00018481795,
+            0.028880201,
+            6.4955675e-05,
+            0.00098200247,
+            0.0017503778,
+            0.0043841205,
+            2.168147e-05,
+            0.00027477642,
+            0.0080170687,
+            0.0016799167
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "energy",
+          "power",
+          "carbon",
+          "green",
+          "climate",
+          "water",
+          "environmental",
+          "china",
+          "coal",
+          "emissions"
+        ],
+        "frex": [
+          "carbon",
+          "emissions",
+          "renewable",
+          "pollution",
+          "dioxide",
+          "coal",
+          "hydrogen",
+          "waste",
+          "electricity",
+          "grid"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -87.5125444446735,
+        "exclusivity": 9.87882897926991
+      }
     },
     {
       "id": 10,
@@ -179,15 +971,103 @@
           "id": "3110031856",
           "title": "Manila's latest provocation 'risky, futile'",
           "date": "2024-09-27",
-          "url": "https://www.chinadaily.com.cn/a/202409/27/WS66f61018a310f1265a1c52a0.html"
+          "url": "https://www.chinadaily.com.cn/a/202409/27/WS66f61018a310f1265a1c52a0.html",
+          "model_doc_id": "3110031856",
+          "topic_weights": [
+            0.000147891,
+            0.0025726627,
+            7.472992e-05,
+            0.0017125185,
+            0.0028098489,
+            0.0023456241,
+            0.00015868152,
+            0.00027266858,
+            0.00014189622,
+            0.97382706,
+            5.3641015e-05,
+            0.00052660354,
+            0.00037480847,
+            0.00033661039,
+            0.00044555741,
+            0.001083558,
+            0.0012296282,
+            0.00015879404,
+            2.1604988e-05,
+            0.0026140569,
+            0.0061964369,
+            0.00069219718,
+            0.00034378926,
+            0.0002130058,
+            0.0016460993
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "3276406928",
           "title": "Japan PM's remarks on Taiwan send severely wrong signal",
           "date": "2025-11-29",
-          "url": "https://global.chinadaily.com.cn/a/202511/29/WS692a3754a310d6866eb2c045.html"
+          "url": "https://global.chinadaily.com.cn/a/202511/29/WS692a3754a310d6866eb2c045.html",
+          "model_doc_id": "3276406928",
+          "topic_weights": [
+            0.00018749804,
+            0.0027686446,
+            7.6316297e-05,
+            0.0010845311,
+            0.0051255254,
+            0.0023208312,
+            0.00019160568,
+            0.00030148652,
+            0.00014387202,
+            0.97331989,
+            6.1376857e-05,
+            0.0006340844,
+            0.0004318993,
+            0.0003647749,
+            0.00046539697,
+            0.0016408411,
+            0.0013158006,
+            0.00010385041,
+            2.0441617e-05,
+            0.0016814984,
+            0.0052228505,
+            0.00081209914,
+            0.00031005399,
+            0.00034147358,
+            0.0010733329
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "china",
+          "taiwan",
+          "japan",
+          "military",
+          "japanese",
+          "chinese",
+          "war",
+          "sea",
+          "defense",
+          "china's"
+        ],
+        "frex": [
+          "straits",
+          "taiwan",
+          "strait",
+          "abe",
+          "taiwan's",
+          "territorial",
+          "japan's",
+          "reunification",
+          "japanese",
+          "dpp"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -96.8994435728952,
+        "exclusivity": 9.72828644233059
+      }
     },
     {
       "id": 11,
@@ -197,7 +1077,36 @@
           "id": "2329918248",
           "title": "Trading in stock index options starts",
           "date": "2019-12-24",
-          "url": "https://www.chinadaily.com.cn/a/201912/24/WS5e017c34a310cf3e35580455.html"
+          "url": "https://www.chinadaily.com.cn/a/201912/24/WS5e017c34a310cf3e35580455.html",
+          "model_doc_id": "2329918248",
+          "topic_weights": [
+            0.0077540991,
+            0.0085298456,
+            0.00095050043,
+            6.7788074e-05,
+            0.003708475,
+            0.00044652159,
+            0.00029553272,
+            1.0949762e-05,
+            0.00037311084,
+            3.4187757e-05,
+            0.93762112,
+            0.00034465335,
+            0.001538795,
+            1.2929248e-05,
+            0.00089665514,
+            1.3189126e-05,
+            0.00072971225,
+            2.5778429e-05,
+            0.0028145208,
+            1.5384512e-05,
+            0.0010676435,
+            1.6857306e-05,
+            4.0883893e-05,
+            0.032286704,
+            0.00040417461
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "WS5f1f77d2a31083481725c606",
@@ -205,9 +1114,68 @@
           "date": "2020-07-28",
           "url": "https://global.chinadaily.com.cn/a/202007/28/WS5f1f77d2a31083481725c606.html",
           "selection_method": "topic_fit",
-          "replaces_id": "1734893518"
+          "replaces_id": "1734893518",
+          "model_doc_id": "2427369497",
+          "topic_weights": [
+            0.1685354,
+            0.0020457904,
+            0.0041359537,
+            0.00030649736,
+            0.0056734462,
+            0.0013773148,
+            0.0063933306,
+            8.8083798e-05,
+            0.0057141255,
+            5.2248502e-05,
+            0.72278333,
+            0.00082499732,
+            0.013077647,
+            0.00013869205,
+            0.001839108,
+            2.1056963e-05,
+            0.0024976989,
+            5.4657201e-05,
+            0.011179465,
+            6.9801172e-05,
+            0.0013158338,
+            1.3068098e-05,
+            0.00012620278,
+            0.051043347,
+            0.00069288805
+          ],
+          "model_match_method": "unique_normalized_title_and_date"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "market",
+          "financial",
+          "companies",
+          "investment",
+          "china",
+          "foreign",
+          "bank",
+          "business",
+          "chinese",
+          "billion"
+        ],
+        "frex": [
+          "investors",
+          "soes",
+          "banking",
+          "banks",
+          "stock",
+          "renminbi",
+          "securities",
+          "financing",
+          "financial",
+          "currency"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -54.3371766607173,
+        "exclusivity": 9.79297102853763
+      }
     },
     {
       "id": 12,
@@ -217,15 +1185,103 @@
           "id": "2915134888",
           "title": "College students overwhelmingly opting for postgraduate studies",
           "date": "2024-01-17",
-          "url": "https://mobile.chinadaily.com.cn/html5/2024-01/17/content_004_65a6ec46ed50211e677e8401.htm"
+          "url": "https://mobile.chinadaily.com.cn/html5/2024-01/17/content_004_65a6ec46ed50211e677e8401.htm",
+          "model_doc_id": "2915134888",
+          "topic_weights": [
+            0.084057711,
+            0.0023988262,
+            0.00063918333,
+            0.00049675844,
+            0.0063922554,
+            0.0099774683,
+            0.0020019277,
+            0.0013286074,
+            0.00051478337,
+            0.0057908962,
+            0.0037961968,
+            0.85558021,
+            0.0041509029,
+            0.00084039621,
+            0.0020054204,
+            0.00056265708,
+            0.0020053724,
+            0.00013098121,
+            0.00092791789,
+            0.00025385481,
+            0.001035352,
+            0.0010667546,
+            0.00089741038,
+            0.012351879,
+            0.00079625583
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2528523444",
           "title": "Schools must take lead on students' workload",
           "date": "2021-05-19",
-          "url": "https://global.chinadaily.com.cn/a/202105/19/WS60a47115a31024ad0babfec3.html"
+          "url": "https://global.chinadaily.com.cn/a/202105/19/WS60a47115a31024ad0babfec3.html",
+          "model_doc_id": "2528523444",
+          "topic_weights": [
+            0.015124019,
+            0.0015570435,
+            0.0005075566,
+            0.00028543462,
+            0.0050834347,
+            0.083079137,
+            0.0060826568,
+            0.0075929388,
+            0.00057260477,
+            0.00022044263,
+            0.0022549722,
+            0.84361297,
+            0.0023217651,
+            0.0012010356,
+            0.00063839514,
+            0.0008963531,
+            0.0019370686,
+            0.00032581715,
+            0.0018842596,
+            0.00010222182,
+            0.00059973774,
+            0.0023799676,
+            0.0013705269,
+            0.019735748,
+            0.00063386408
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "students",
+          "university",
+          "school",
+          "education",
+          "children",
+          "chinese",
+          "people",
+          "young",
+          "china",
+          "year"
+        ],
+        "frex": [
+          "students",
+          "teachers",
+          "teaching",
+          "graduates",
+          "school",
+          "schools",
+          "vocational",
+          "campus",
+          "education",
+          "student"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -68.9989320189513,
+        "exclusivity": 9.63736690809078
+      }
     },
     {
       "id": 13,
@@ -235,7 +1291,36 @@
           "id": "2117229927",
           "title": "Third route to link Nanjing, Shanghai",
           "date": "2018-10-10",
-          "url": "https://www.chinadaily.com.cn/a/201810/10/WS5bbd4191a310eff3032816de.html"
+          "url": "https://www.chinadaily.com.cn/a/201810/10/WS5bbd4191a310eff3032816de.html",
+          "model_doc_id": "2117229927",
+          "topic_weights": [
+            0.0013332881,
+            0.0010595744,
+            0.00097942085,
+            0.0015064201,
+            0.0015326801,
+            0.00043153192,
+            0.00042462783,
+            0.0022107679,
+            0.0011913369,
+            8.0326674e-05,
+            0.0012573299,
+            0.0014658411,
+            0.95592391,
+            0.0081026601,
+            0.016424615,
+            0.0010337689,
+            0.00070949871,
+            4.7360871e-05,
+            0.00099243561,
+            0.00023398992,
+            6.6644589e-06,
+            0.00027401914,
+            0.00074029987,
+            0.0019711722,
+            6.6462577e-05
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "WS65160ed8a310d2dce4bb8766",
@@ -243,9 +1328,68 @@
           "date": "2023-09-29",
           "url": "https://www.chinadaily.com.cn/a/202309/29/WS65160ed8a310d2dce4bb8766.html",
           "selection_method": "topic_fit",
-          "replaces_id": "1719536760"
+          "replaces_id": "1719536760",
+          "model_doc_id": "2869739383",
+          "topic_weights": [
+            0.0068962718,
+            0.0068129404,
+            0.0020207686,
+            0.075111017,
+            0.0051605995,
+            0.031073747,
+            0.0023552442,
+            0.026996396,
+            0.0025862791,
+            0.07482782,
+            0.0027028876,
+            0.010618329,
+            0.57532603,
+            0.0069460417,
+            0.064527206,
+            0.0058204564,
+            0.0035761464,
+            0.0010708433,
+            0.019484179,
+            0.0015242284,
+            0.0010721543,
+            0.010959555,
+            0.0040371651,
+            0.057377044,
+            0.0011166349
+          ],
+          "model_match_method": "unique_normalized_title_and_date"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "city",
+          "province",
+          "beijing",
+          "area",
+          "cities",
+          "new",
+          "local",
+          "construction",
+          "yuan",
+          "shanghai"
+        ],
+        "frex": [
+          "railway",
+          "rail",
+          "zone",
+          "trains",
+          "qingdao",
+          "guangdong",
+          "city's",
+          "tianjin",
+          "municipal",
+          "chongqing"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -54.1949027635499,
+        "exclusivity": 9.82280002249605
+      }
     },
     {
       "id": 14,
@@ -255,15 +1399,103 @@
           "id": "2423631027",
           "title": "In search of greener pastures",
           "date": "2020-07-15",
-          "url": "https://www.chinadaily.com.cn/a/202007/15/WS5f0e6e30a310834817259927.html"
+          "url": "https://www.chinadaily.com.cn/a/202007/15/WS5f0e6e30a310834817259927.html",
+          "model_doc_id": "2423631027",
+          "topic_weights": [
+            0.00056944258,
+            0.00050560897,
+            0.0018001311,
+            0.00074478722,
+            0.0015253886,
+            0.0034278489,
+            0.0032447265,
+            0.0095786797,
+            0.0015820853,
+            0.00029211913,
+            8.8477434e-05,
+            0.0022339232,
+            0.0059376271,
+            0.95921469,
+            0.0012939118,
+            0.0039158682,
+            0.00085044297,
+            8.0683669e-05,
+            0.00012047044,
+            0.0012756417,
+            4.1269315e-05,
+            0.00077473227,
+            0.00045792694,
+            0.00029217877,
+            0.00015135233
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2730396803",
           "title": "Regreening grasslands raises Horqin's banner",
           "date": "2022-11-01",
-          "url": "https://regional.chinadaily.com.cn/innermongolia/2022-11/01/c_826322.htm"
+          "url": "https://regional.chinadaily.com.cn/innermongolia/2022-11/01/c_826322.htm",
+          "model_doc_id": "2730396803",
+          "topic_weights": [
+            0.0029531829,
+            0.0014980832,
+            0.0050393688,
+            0.0013859908,
+            0.0031156838,
+            0.0059098434,
+            0.0019870244,
+            0.0066963406,
+            0.011492779,
+            0.00052471692,
+            0.00026239999,
+            0.0029757093,
+            0.0074601802,
+            0.93573809,
+            0.0016729662,
+            0.0049502966,
+            0.0011672304,
+            0.00014169984,
+            0.00019513028,
+            0.0021141809,
+            0.00017651731,
+            0.00066202349,
+            0.00072512828,
+            0.00086069526,
+            0.00029473001
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "village",
+          "local",
+          "county",
+          "rural",
+          "region",
+          "xinjiang",
+          "water",
+          "autonomous",
+          "river",
+          "year"
+        ],
+        "frex": [
+          "villagers",
+          "species",
+          "tibetan",
+          "wetland",
+          "pandas",
+          "lhasa",
+          "trees",
+          "village",
+          "grassland",
+          "wildlife"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -85.9148124432055,
+        "exclusivity": 9.67644048441304
+      }
     },
     {
       "id": 15,
@@ -273,15 +1505,103 @@
           "id": "2770773619",
           "title": "Trips abroad take off for holiday",
           "date": "2023-01-31",
-          "url": "https://www.chinadaily.com.cn/a/202301/31/WS63d880d5a31057c47ebac09c.html"
+          "url": "https://www.chinadaily.com.cn/a/202301/31/WS63d880d5a31057c47ebac09c.html",
+          "model_doc_id": "2770773619",
+          "topic_weights": [
+            0.0028986046,
+            0.014708698,
+            0.0010388086,
+            0.047511101,
+            0.00059764646,
+            0.0013345581,
+            0.00095953635,
+            0.0013656841,
+            0.00094570883,
+            0.001293733,
+            0.0012338031,
+            0.00046667532,
+            0.022628335,
+            0.0010959737,
+            0.88368279,
+            0.00085107429,
+            0.00035531921,
+            0.0022156904,
+            0.0019867395,
+            0.0027218009,
+            0.00052230782,
+            0.00048882328,
+            0.0058686966,
+            0.0017558477,
+            0.001472034
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "3040758621",
           "title": "Number of foreign visits increases over threefold",
           "date": "2024-04-19",
-          "url": "https://subsites.chinadaily.com.cn/huzhou/2024-04/19/c_985167.htm"
+          "url": "https://subsites.chinadaily.com.cn/huzhou/2024-04/19/c_985167.htm",
+          "model_doc_id": "3040758621",
+          "topic_weights": [
+            0.0079676304,
+            0.0088147568,
+            0.00070930907,
+            0.0018498893,
+            0.0044031856,
+            0.0019092413,
+            0.008531455,
+            0.0034556291,
+            0.00031776773,
+            0.0090358136,
+            0.0015629515,
+            0.017046148,
+            0.030634679,
+            0.0029573436,
+            0.86689276,
+            0.0019398266,
+            0.01671911,
+            0.0004081598,
+            0.0010138444,
+            0.0016885072,
+            0.00079954835,
+            0.00085069024,
+            0.0066163093,
+            0.0020714155,
+            0.00180406
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "tourism",
+          "year",
+          "chinese",
+          "trade",
+          "china",
+          "travel",
+          "international",
+          "tourists",
+          "percent",
+          "overseas"
+        ],
+        "frex": [
+          "destinations",
+          "travelers",
+          "ciie",
+          "expo",
+          "tourism",
+          "travel",
+          "visa",
+          "thailand",
+          "trips",
+          "hainan"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -76.4236511016703,
+        "exclusivity": 9.79113949167919
+      }
     },
     {
       "id": 16,
@@ -291,15 +1611,103 @@
           "id": "3119784814",
           "title": "Excavation unearths 5,000-year-old royal tomb amid capital speculation",
           "date": "2024-10-24",
-          "url": "https://global.chinadaily.com.cn/a/202410/24/WS671997e9a310f1265a1c945e.html"
+          "url": "https://global.chinadaily.com.cn/a/202410/24/WS671997e9a310f1265a1c945e.html",
+          "model_doc_id": "3119784814",
+          "topic_weights": [
+            0.00027528539,
+            0.0026531694,
+            0.00091429747,
+            0.0015324369,
+            0.0020768805,
+            0.0034168442,
+            0.00030598411,
+            0.0022460611,
+            0.0013015944,
+            0.00099621213,
+            9.948315e-05,
+            0.0041313833,
+            0.0062201433,
+            0.01304336,
+            0.0014336552,
+            0.94579571,
+            0.00052592694,
+            3.4654131e-05,
+            0.00018435135,
+            0.00026691132,
+            0.00019258872,
+            0.0047252011,
+            0.00036795909,
+            0.0070233899,
+            0.00023653117
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2760000509",
           "title": "New findings unveiled at Lingjiatan relics site",
           "date": "2023-01-03",
-          "url": "https://www.chinadaily.com.cn/a/202301/03/WS63b39702a31057c47eba76cd.html"
+          "url": "https://www.chinadaily.com.cn/a/202301/03/WS63b39702a31057c47eba76cd.html",
+          "model_doc_id": "2760000509",
+          "topic_weights": [
+            0.00027183839,
+            0.0037856626,
+            0.0014400091,
+            0.0015641161,
+            0.0017640955,
+            0.002250944,
+            0.00050626765,
+            0.0034757922,
+            0.0014536516,
+            0.00061392452,
+            0.00015157962,
+            0.0017600448,
+            0.035201352,
+            0.0071512987,
+            0.0039044125,
+            0.92315018,
+            0.00028984001,
+            4.8291713e-05,
+            0.00027466958,
+            0.00027530003,
+            7.2871124e-05,
+            0.0061842394,
+            0.00044999275,
+            0.0037070243,
+            0.00025260641
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "cultural",
+          "culture",
+          "chinese",
+          "museum",
+          "ancient",
+          "heritage",
+          "exhibition",
+          "history",
+          "traditional",
+          "dynasty"
+        ],
+        "frex": [
+          "relics",
+          "archaeological",
+          "artifacts",
+          "museum",
+          "heritage",
+          "museums",
+          "porcelain",
+          "ancient",
+          "temple",
+          "archaeology"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -67.5268424773142,
+        "exclusivity": 9.78788139406381
+      }
     },
     {
       "id": 17,
@@ -309,15 +1717,103 @@
           "id": "2019905041",
           "title": "Lawyers' associations targeting malpractice",
           "date": "2018-03-31",
-          "url": "https://www.chinadaily.com.cn/a/201803/31/WS5abf171da3105cdcf651582e.html"
+          "url": "https://www.chinadaily.com.cn/a/201803/31/WS5abf171da3105cdcf651582e.html",
+          "model_doc_id": "2019905041",
+          "topic_weights": [
+            0.0027114898,
+            0.00028941163,
+            0.00081962545,
+            0.00033602884,
+            0.003505409,
+            0.0017593302,
+            0.00082278886,
+            0.00043356617,
+            0.00054347422,
+            0.00034543514,
+            0.029054191,
+            0.0014142214,
+            0.0024835034,
+            0.00019705498,
+            0.00079154741,
+            6.2302512e-05,
+            0.94511878,
+            0.00010566605,
+            0.0033196011,
+            0.00064230117,
+            0.00095728354,
+            6.7184083e-05,
+            0.00010926608,
+            0.0029516313,
+            0.0011589261
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2327586205",
           "title": "Yunnan high court upholds gang leader's 25-year sentence",
           "date": "2019-12-18",
-          "url": "https://www.chinadaily.com.cn/a/201912/18/WS5df99312a310cf3e3557eed0.html"
+          "url": "https://www.chinadaily.com.cn/a/201912/18/WS5df99312a310cf3e3557eed0.html",
+          "model_doc_id": "2327586205",
+          "topic_weights": [
+            0.00076658727,
+            0.0001284816,
+            0.00030967212,
+            0.00056391157,
+            0.0063736592,
+            0.0048063039,
+            0.00241659,
+            0.0047163684,
+            0.00043276203,
+            0.00087212218,
+            0.0011707665,
+            0.011297853,
+            0.010631239,
+            0.0041265655,
+            0.00098450482,
+            0.00071506586,
+            0.94333905,
+            0.00019127205,
+            0.00071019185,
+            0.0017766546,
+            0.00021840556,
+            0.00076115184,
+            0.00043820112,
+            0.0010078287,
+            0.0012447936
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "law",
+          "public",
+          "court",
+          "police",
+          "information",
+          "security",
+          "authorities",
+          "legal",
+          "according",
+          "cases"
+        ],
+        "frex": [
+          "criminal",
+          "fraud",
+          "sentenced",
+          "prosecutors",
+          "suspects",
+          "judicial",
+          "procuratorate",
+          "lawyers",
+          "prison",
+          "enforcement"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -69.0521097743406,
+        "exclusivity": 9.74555477497016
+      }
     },
     {
       "id": 18,
@@ -327,15 +1823,103 @@
           "id": "2914916302",
           "title": "Vinicius hat trick secures 13th Super Cup for Madrid",
           "date": "2024-01-16",
-          "url": "https://www.chinadaily.com.cn/a/202401/16/WS65a5edcca3105f21a507c850.html"
+          "url": "https://www.chinadaily.com.cn/a/202401/16/WS65a5edcca3105f21a507c850.html",
+          "model_doc_id": "2914916302",
+          "topic_weights": [
+            4.7711183e-05,
+            0.00011172988,
+            1.2866363e-05,
+            0.0001051447,
+            1.4195787e-05,
+            0.0022573997,
+            4.4279375e-05,
+            0.0002580421,
+            2.4815958e-05,
+            5.1649316e-05,
+            3.3990229e-05,
+            9.08773e-05,
+            6.5253902e-05,
+            2.445539e-05,
+            8.6090477e-05,
+            3.9794562e-05,
+            6.5394233e-05,
+            0.99203467,
+            0.00012922224,
+            0.00042417264,
+            4.8383066e-05,
+            0.00034689976,
+            0.0025374778,
+            2.6252157e-05,
+            0.0011192168
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "3184798042",
           "title": "Celtics, Thunder keep streaks alive, as Lakers shoot down Rockets",
           "date": "2025-04-02",
-          "url": "https://www.chinadaily.com.cn/a/202504/02/WS67eca7eca3104d9fd381d3c6.html"
+          "url": "https://www.chinadaily.com.cn/a/202504/02/WS67eca7eca3104d9fd381d3c6.html",
+          "model_doc_id": "3184798042",
+          "topic_weights": [
+            7.8026584e-05,
+            0.00015999463,
+            1.814373e-05,
+            0.00013880419,
+            1.6324699e-05,
+            0.0026449882,
+            5.8197584e-05,
+            0.00027723151,
+            3.1343574e-05,
+            6.1354476e-05,
+            4.5232868e-05,
+            9.7711956e-05,
+            6.38786e-05,
+            2.7825865e-05,
+            0.00010960962,
+            5.6613793e-05,
+            6.0639137e-05,
+            0.99101943,
+            0.00017942108,
+            0.00042673494,
+            0.00011346264,
+            0.00038176012,
+            0.0024325077,
+            4.9813778e-05,
+            0.0014509257
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "game",
+          "year",
+          "season",
+          "league",
+          "team",
+          "time",
+          "players",
+          "win",
+          "second",
+          "points"
+        ],
+        "frex": [
+          "pga",
+          "djokovic",
+          "playoff",
+          "lakers",
+          "messi",
+          "nba",
+          "wimbledon",
+          "bayern",
+          "chelsea",
+          "striker"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -72.6539742626185,
+        "exclusivity": 9.49049513003868
+      }
     },
     {
       "id": 19,
@@ -345,7 +1929,36 @@
           "id": "2252882680",
           "title": "Sales soar in June as Audi bucks current market performance",
           "date": "2019-07-08",
-          "url": "https://www.chinadaily.com.cn/a/201907/08/WS5d2292a6a3105895c2e7c226.html"
+          "url": "https://www.chinadaily.com.cn/a/201907/08/WS5d2292a6a3105895c2e7c226.html",
+          "model_doc_id": "2252882680",
+          "topic_weights": [
+            0.0037042398,
+            0.00011439653,
+            0.00098765607,
+            0.00020163409,
+            3.6915171e-05,
+            0.0018654979,
+            0.00015185172,
+            0.0014684679,
+            0.00023045905,
+            8.7811477e-06,
+            0.0018695191,
+            0.0001877561,
+            0.00077049271,
+            3.0116715e-05,
+            0.0012780062,
+            4.2838812e-05,
+            0.00028842385,
+            0.00049192854,
+            0.98112762,
+            1.9439523e-05,
+            6.8296227e-05,
+            0.00034923534,
+            0.0003653302,
+            0.0039310995,
+            0.00040996983
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "WS62f45d60a310fd2b29e7195f",
@@ -353,9 +1966,68 @@
           "date": "2022-08-11",
           "url": "https://www.chinadaily.com.cn/a/202208/11/WS62f45d60a310fd2b29e7195f.html",
           "selection_method": "topic_fit",
-          "replaces_id": "2029917299"
+          "replaces_id": "2029917299",
+          "model_doc_id": "2700410923",
+          "topic_weights": [
+            0.025079742,
+            0.024694441,
+            0.084763892,
+            0.003482311,
+            0.00056563946,
+            0.0044838181,
+            0.0011586599,
+            0.0022860253,
+            0.017676383,
+            0.016310493,
+            0.0028313932,
+            0.00030076661,
+            0.011700251,
+            0.00099966279,
+            0.088871211,
+            0.0012446244,
+            0.00052675349,
+            0.0096638333,
+            0.62535155,
+            0.0019139451,
+            0.004874405,
+            0.0033049956,
+            0.0045659877,
+            0.0062547806,
+            0.057094466
+          ],
+          "model_match_method": "unique_normalized_title_and_date"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "china",
+          "market",
+          "year",
+          "company",
+          "chinese",
+          "sales",
+          "new",
+          "percent",
+          "million",
+          "products"
+        ],
+        "frex": [
+          "volkswagen",
+          "carmaker",
+          "brands",
+          "carmakers",
+          "auto",
+          "automaker",
+          "audi",
+          "bmw",
+          "automakers",
+          "tmall"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -44.476644830101,
+        "exclusivity": 9.52849718847393
+      }
     },
     {
       "id": 20,
@@ -365,15 +2037,103 @@
           "id": "3110031954",
           "title": "Isr ael rejects proposal for cease-fire with Hezbollah",
           "date": "2024-09-27",
-          "url": "https://www.chinadaily.com.cn/a/202409/27/WS66f61c65a310f1265a1c5368.html"
+          "url": "https://www.chinadaily.com.cn/a/202409/27/WS66f61c65a310f1265a1c5368.html",
+          "model_doc_id": "3110031954",
+          "topic_weights": [
+            0.00051222648,
+            0.0021041771,
+            0.0016658173,
+            0.0023628839,
+            0.00045199532,
+            0.001528053,
+            0.00072406064,
+            0.00063896168,
+            0.0014226013,
+            0.0016448733,
+            0.00012437897,
+            0.00030193152,
+            0.0010473077,
+            0.0014385242,
+            0.00062553521,
+            0.0002911081,
+            0.0015980641,
+            0.00052962877,
+            9.5992531e-05,
+            0.97317296,
+            0.0021903121,
+            9.8509132e-05,
+            0.00019207261,
+            0.00016410307,
+            0.0050739045
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "3186395157",
           "title": "Senior Hamas official killed in Israeli strike in Lebanon",
           "date": "2025-04-05",
-          "url": "https://www.chinadaily.com.cn/a/202504/05/WS67f064e5a3104d9fd381dab5.html"
+          "url": "https://www.chinadaily.com.cn/a/202504/05/WS67f064e5a3104d9fd381dab5.html",
+          "model_doc_id": "3186395157",
+          "topic_weights": [
+            0.00021004661,
+            0.0016450097,
+            0.00023193669,
+            0.0037517417,
+            0.00055372954,
+            0.0019704301,
+            0.00067513675,
+            0.00058366108,
+            0.00060928072,
+            0.008065993,
+            4.5055502e-05,
+            0.00035360284,
+            0.00078700372,
+            0.0012081346,
+            0.00043391826,
+            0.0004420304,
+            0.0017520285,
+            0.00083836383,
+            2.9900139e-05,
+            0.96774411,
+            0.0025987676,
+            0.0001942136,
+            0.00025841521,
+            8.2098064e-05,
+            0.0049354048
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "people",
+          "russian",
+          "russia",
+          "killed",
+          "israel",
+          "monday",
+          "sunday",
+          "police",
+          "military",
+          "iran"
+        ],
+        "frex": [
+          "gaza",
+          "israeli",
+          "palestinian",
+          "hamas",
+          "syrian",
+          "israel's",
+          "taliban",
+          "afghan",
+          "iran's",
+          "israel"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -107.60519680645,
+        "exclusivity": 9.73928590290868
+      }
     },
     {
       "id": 21,
@@ -383,15 +2143,103 @@
           "id": "1925335619",
           "title": "Tillerson's rational overture",
           "date": "2017-08-03",
-          "url": "https://www.chinadaily.com.cn/a/201708/03/WS59bb53cca310d4d9ab7e24e5.html"
+          "url": "https://www.chinadaily.com.cn/a/201708/03/WS59bb53cca310d4d9ab7e24e5.html",
+          "model_doc_id": "1925335619",
+          "topic_weights": [
+            0.0014813292,
+            0.0044483878,
+            0.00023398388,
+            0.00014122255,
+            0.0010012488,
+            0.0029852567,
+            7.9408434e-05,
+            6.1490887e-06,
+            0.00019800731,
+            0.0038636588,
+            0.0010802392,
+            5.0827413e-05,
+            2.2662085e-05,
+            6.0998882e-06,
+            8.4319756e-05,
+            1.1683715e-05,
+            0.0012099218,
+            6.1328908e-05,
+            8.7355234e-05,
+            0.0011787261,
+            0.97325194,
+            6.5772729e-06,
+            1.7627897e-05,
+            0.0003904661,
+            0.0081015797
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2124616368",
           "title": "Poison pill terms will kill fair trade",
           "date": "2018-10-25",
-          "url": "https://www.chinadaily.com.cn/a/201810/25/WS5bd0f705a310eff3032845de.html"
+          "url": "https://www.chinadaily.com.cn/a/201810/25/WS5bd0f705a310eff3032845de.html",
+          "model_doc_id": "2124616368",
+          "topic_weights": [
+            0.0091491789,
+            0.010632607,
+            0.0006946901,
+            0.00012893986,
+            0.0028059559,
+            0.0026522418,
+            9.6934607e-05,
+            5.1060829e-06,
+            0.00042989972,
+            0.0013036584,
+            0.02015166,
+            9.8632263e-05,
+            7.9034289e-05,
+            6.175163e-06,
+            0.00023505332,
+            9.5228415e-06,
+            0.0015269896,
+            4.2184463e-05,
+            0.00045338861,
+            0.00040229721,
+            0.94170046,
+            5.7168504e-06,
+            2.489136e-05,
+            0.0036846113,
+            0.0036801978
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "china",
+          "trade",
+          "countries",
+          "global",
+          "international",
+          "united",
+          "states",
+          "security",
+          "world",
+          "chinese"
+        ],
+        "frex": [
+          "tariffs",
+          "dprk",
+          "tariff",
+          "rok",
+          "wto",
+          "pyongyang",
+          "sanctions",
+          "washington's",
+          "geopolitical",
+          "unilateral"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -44.600517063747,
+        "exclusivity": 9.42921167177465
+      }
     },
     {
       "id": 22,
@@ -401,15 +2249,103 @@
           "id": "2568058113",
           "title": "Ballet company to have another tilt at old favorite",
           "date": "2021-09-02",
-          "url": "https://www.chinadaily.com.cn/a/202109/02/WS61303b8ca310efa1bd66cde8.html"
+          "url": "https://www.chinadaily.com.cn/a/202109/02/WS61303b8ca310efa1bd66cde8.html",
+          "model_doc_id": "2568058113",
+          "topic_weights": [
+            5.6006691e-05,
+            0.00056723383,
+            1.754149e-05,
+            0.00012355646,
+            0.00039564646,
+            0.0085716946,
+            0.00023057492,
+            0.001972032,
+            1.8049634e-05,
+            0.00035388331,
+            4.171706e-05,
+            0.002863091,
+            0.00035230585,
+            0.00021580386,
+            0.00041016715,
+            0.0035114544,
+            0.00013773116,
+            0.0023604969,
+            0.00054196658,
+            9.712192e-05,
+            2.9987572e-05,
+            0.97135419,
+            0.0049664713,
+            0.00041721074,
+            0.00039405361
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2704094190",
           "title": "Pomp, youth and tradition to the fore",
           "date": "2022-08-20",
-          "url": "https://mobile.chinadaily.com.cn/cn/html5/2022-08/20/content_009_62ffd425ed50696f9f84d990.htm"
+          "url": "https://mobile.chinadaily.com.cn/cn/html5/2022-08/20/content_009_62ffd425ed50696f9f84d990.htm",
+          "model_doc_id": "2704094190",
+          "topic_weights": [
+            5.9690512e-05,
+            0.0006119376,
+            6.0040078e-05,
+            0.0001955896,
+            0.00057667156,
+            0.0033265678,
+            0.00013942482,
+            0.0025203845,
+            6.8096735e-05,
+            0.00031251763,
+            2.7526603e-05,
+            0.0038872396,
+            0.0014761355,
+            0.010904954,
+            0.00062077655,
+            0.0079952367,
+            0.00015593316,
+            0.0006317526,
+            0.00017971954,
+            0.00024909509,
+            8.1253766e-06,
+            0.96396345,
+            0.0015842589,
+            0.00030558411,
+            0.00013930783
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "chinese",
+          "art",
+          "music",
+          "china",
+          "film",
+          "beijing",
+          "new",
+          "shanghai",
+          "arts",
+          "works"
+        ],
+        "frex": [
+          "opera",
+          "artists",
+          "musical",
+          "orchestra",
+          "artist",
+          "musicians",
+          "music",
+          "album",
+          "ballet",
+          "film"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -92.4635170430543,
+        "exclusivity": 9.30449031265758
+      }
     },
     {
       "id": 23,
@@ -419,7 +2355,36 @@
           "id": "2875581036",
           "title": "Chinese athletes ready to shine at Asian Para Games",
           "date": "2023-10-12",
-          "url": "https://subsites.chinadaily.com.cn/ezhejiang/equzhou/2023-10/12/c_930194.htm"
+          "url": "https://subsites.chinadaily.com.cn/ezhejiang/equzhou/2023-10/12/c_930194.htm",
+          "model_doc_id": "2875581036",
+          "topic_weights": [
+            0.00021713194,
+            0.00085242558,
+            6.1282306e-05,
+            0.00032084878,
+            0.00060827576,
+            0.0022177587,
+            0.00032549287,
+            0.0014223369,
+            0.00024406747,
+            0.00021725926,
+            7.0359369e-05,
+            0.001385133,
+            0.0014215814,
+            0.00045712598,
+            0.00086945831,
+            0.00041733991,
+            0.00014837434,
+            0.0080149733,
+            0.00040964564,
+            0.00012771333,
+            4.7789163e-05,
+            0.0011818797,
+            0.97810626,
+            0.00065115787,
+            0.00020431777
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "WS66b9772fa3104e74fddb989c",
@@ -427,9 +2392,68 @@
           "date": "2024-08-12",
           "url": "https://www.chinadaily.com.cn/a/202408/12/WS66b9772fa3104e74fddb989c.html",
           "selection_method": "topic_fit",
-          "replaces_id": "1698914893"
+          "replaces_id": "1698914893",
+          "model_doc_id": "3091340957",
+          "topic_weights": [
+            0.0006429971,
+            0.0012692986,
+            0.00010844183,
+            0.00058693043,
+            0.0005620736,
+            0.011219266,
+            0.0003547761,
+            0.0023369179,
+            0.00050332397,
+            0.00026046264,
+            0.00025473433,
+            0.0017904192,
+            0.0013637636,
+            0.00037665499,
+            0.0011353245,
+            0.00063002028,
+            0.00034267429,
+            0.082970925,
+            0.0037674156,
+            0.00022274227,
+            0.00020217094,
+            0.0038088793,
+            0.88215905,
+            0.0022802365,
+            0.00085048535
+          ],
+          "model_match_method": "unique_normalized_title_and_date"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "sports",
+          "games",
+          "team",
+          "world",
+          "china",
+          "chinese",
+          "winter",
+          "olympic",
+          "beijing",
+          "olympics"
+        ],
+        "frex": [
+          "olympics",
+          "athletes",
+          "olympic",
+          "sports",
+          "skating",
+          "medal",
+          "skiing",
+          "ski",
+          "medals",
+          "xiaochen"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -91.9125787238837,
+        "exclusivity": 9.70951034635184
+      }
     },
     {
       "id": 24,
@@ -439,15 +2463,103 @@
           "id": "2634628871",
           "title": "Upgrade manufacturing sector to become an industrial leader",
           "date": "2022-03-02",
-          "url": "https://www.chinadaily.com.cn/a/202203/02/WS621eb22aa310cdd39bc89a6e.html"
+          "url": "https://www.chinadaily.com.cn/a/202203/02/WS621eb22aa310cdd39bc89a6e.html",
+          "model_doc_id": "2634628871",
+          "topic_weights": [
+            0.022401303,
+            0.0055426839,
+            0.0020029473,
+            0.00098413217,
+            0.016966578,
+            0.0035993527,
+            0.0051342137,
+            6.0094015e-05,
+            0.0058721346,
+            0.00015191699,
+            0.0055607851,
+            0.0025688941,
+            0.0034939751,
+            0.00019841429,
+            0.00072413072,
+            0.00035171228,
+            0.0011076775,
+            1.1244177e-05,
+            0.0037437547,
+            2.4408837e-05,
+            0.0030356615,
+            0.00012525829,
+            0.0003035095,
+            0.91588783,
+            0.00014737117
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "3232515434",
           "title": "AI advances spur growth of internet",
           "date": "2025-07-24",
-          "url": "https://global.chinadaily.com.cn/a/202507/24/WS6881884da310ad07b5d91a4e.html"
+          "url": "https://global.chinadaily.com.cn/a/202507/24/WS6881884da310ad07b5d91a4e.html",
+          "model_doc_id": "3232515434",
+          "topic_weights": [
+            0.044133928,
+            0.0037924126,
+            0.0015819127,
+            0.00075009657,
+            0.010088881,
+            0.0011783952,
+            0.00074653118,
+            9.04189e-05,
+            0.0027830137,
+            6.8504087e-05,
+            0.0049872156,
+            0.0024808589,
+            0.012767785,
+            0.0003034648,
+            0.001864391,
+            0.00063035992,
+            0.00037841516,
+            7.9133761e-06,
+            0.0054416354,
+            1.098134e-05,
+            0.00057078758,
+            0.00018486629,
+            0.00022352113,
+            0.90488136,
+            5.2350784e-05
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "technology",
+          "development",
+          "innovation",
+          "china",
+          "industry",
+          "new",
+          "digital",
+          "industrial",
+          "research",
+          "data"
+        ],
+        "frex": [
+          "innovation",
+          "digital",
+          "computing",
+          "technological",
+          "intelligent",
+          "tech",
+          "robots",
+          "artificial",
+          "technologies",
+          "cloud"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -56.5927252795537,
+        "exclusivity": 9.8013428850177
+      }
     },
     {
       "id": 25,
@@ -457,15 +2569,117 @@
           "id": "2185937966",
           "title": "UK's Labour Party could back another referendum on Brexit",
           "date": "2019-02-27",
-          "url": "https://www.chinadaily.com.cn/a/201902/27/WS5c75e369a3106c65c34eb998.html"
+          "url": "https://www.chinadaily.com.cn/a/201902/27/WS5c75e369a3106c65c34eb998.html",
+          "model_doc_id": "2185937966",
+          "topic_weights": [
+            0.0013138514,
+            0.0014465675,
+            0.00015454968,
+            0.00030374271,
+            0.0011285275,
+            0.017524064,
+            0.00042613709,
+            0.00040172209,
+            0.00024243495,
+            0.0014277615,
+            0.0011118513,
+            0.00094777643,
+            0.00024848458,
+            5.7345678e-05,
+            0.0003441954,
+            0.0002296161,
+            0.0049764612,
+            0.0028465434,
+            0.00063159905,
+            0.002759024,
+            0.0065954062,
+            0.00053198903,
+            0.00026133473,
+            0.00023974052,
+            0.95384926
+          ],
+          "model_match_method": "original_document_id"
         },
         {
           "id": "2726561012",
           "title": "Truss resigns as British PM",
           "date": "2022-10-21",
-          "url": "https://www.chinadaily.com.cn/a/202210/21/WS6351de01a310fd2b29e7dafa.html"
+          "url": "https://www.chinadaily.com.cn/a/202210/21/WS6351de01a310fd2b29e7dafa.html",
+          "model_doc_id": "2726561012",
+          "topic_weights": [
+            0.0022170567,
+            0.0037572305,
+            0.00043355167,
+            0.00062483334,
+            0.00093270442,
+            0.0097766416,
+            0.0012532608,
+            0.00039577534,
+            0.0006518045,
+            0.0022020026,
+            0.00094694219,
+            0.00082269171,
+            0.00044993253,
+            0.00010802306,
+            0.00086531416,
+            0.00033504632,
+            0.0018396555,
+            0.0041383072,
+            0.00057413423,
+            0.0090359887,
+            0.0089182984,
+            0.00043021856,
+            0.00045322758,
+            0.00033015403,
+            0.94850719
+          ],
+          "model_match_method": "original_document_id"
         }
-      ]
+      ],
+      "keywords": {
+        "probability": [
+          "president",
+          "new",
+          "european",
+          "united",
+          "states",
+          "government",
+          "minister",
+          "trump",
+          "prime",
+          "election"
+        ],
+        "frex": [
+          "brexit",
+          "chinadailyuk",
+          "parliament",
+          "macron",
+          "republican",
+          "democrats",
+          "election",
+          "vote",
+          "voters",
+          "uk's"
+        ]
+      },
+      "diagnostics": {
+        "semantic_coherence": -88.6719011225262,
+        "exclusivity": 9.64796801384283
+      }
     }
-  ]
+  ],
+  "model": {
+    "engine": "R stm",
+    "topics": 25,
+    "seed": 20261017,
+    "prevalence": "~s(year_time)",
+    "modeled_articles": 180958,
+    "version": "Original R stm; K=25; prevalence ~s(year_time); seed 20261017",
+    "weights_order": "Topic IDs 1 through 25",
+    "precision": "Saved float32 weights serialized with eight significant digits",
+    "retrieved_date": "2026-11-28",
+    "source_sha256": "111507810210f4374cd48825ade9815d4d6a9074a90034f950da36648fe46c0f",
+    "interpretation": "Estimated topic mixtures of modeled ProQuest article versions, not classification confidence. Public web versions may differ. Topic names are provisional interpretations added after fitting.",
+    "keywords": "Ranked words from the fitted topic distributions, shared across articles. FREX balances frequency and exclusivity. Keywords are not article-specific word attributions."
+  }
 }

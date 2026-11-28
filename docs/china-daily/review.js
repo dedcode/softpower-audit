@@ -41,12 +41,13 @@ function renderTopics() {
       if (article.selection_method === 'topic_fit') {
         const selection = document.createElement('p');
         selection.className = 'selection-note';
-        selection.textContent = 'Selected for topic fit';
+        selection.textContent = article.topic_weights ? 'Selected for topic fit · matched to a modeled article' : 'Selected for topic fit';
         card.append(selection);
       }
+      card.append(ChinaDailyTopics.mixture(catalog, article, topic));
       articles.append(card);
     }
-    section.append(heading, articles);
+    section.append(heading, ChinaDailyTopics.keywords(topic), articles);
     return section;
   });
   topicsElement.replaceChildren(...sections);
@@ -65,7 +66,7 @@ async function load() {
   statusElement.textContent = 'Loading topics…';
   retry.hidden = true;
   try {
-    const response = await fetch('articles.json?v=3');
+    const response = await fetch('articles.json?v=4');
     if (!response.ok) throw Error('The China Daily topics could not be loaded.');
     catalog = await response.json();
     filter.replaceChildren(new Option('All topics', ''), ...catalog.topics.map(topic => new Option(topic.id + '. ' + topic.label, topic.id)));

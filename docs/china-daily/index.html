@@ -7,7 +7,9 @@
  <title>China Daily topics · softpower-audit</title>
  <link rel="stylesheet" href="../style.css">
  <link rel="stylesheet" href="review.css?v=3">
- <script src="review.js?v=3" defer></script>
+ <link rel="stylesheet" href="topic-details.css?v=1">
+ <script src="topic-details.js?v=1" defer></script>
+ <script src="review.js?v=4" defer></script>
 </head>
 <body>
  <header class="masthead">
@@ -20,7 +22,13 @@
  <main class="topic-review">
   <p class="eyebrow">CHINA DAILY · 2015–2025</p>
   <h1>Topic review</h1>
-  <p class="review-intro">Two articles for each of 25 provisional topics, all readable on China Daily without signing in. Six public replacements are marked “Selected for topic fit”; these illustrate the topic and have not been ranked by the model.</p>
+  <p class="review-intro">Two articles for each of 25 provisional topics, all readable on China Daily without signing in. Explore each article’s topic mixture and the model keywords behind the proposed names.</p>
+  <details class="model-explanation">
+   <summary>How to read the topic data</summary>
+   <p>The original 25-topic STM assigns a mixture to each article. Its 25 weights sum to approximately 100%; they describe modeled content, not confidence that a topic label is correct. Topic names are provisional interpretations added after inspecting keywords and representative articles.</p>
+   <p>Keyword lists describe a topic across the model. They are not article-specific explanations. Six public replacements were selected for topic fit and matched to unique modeled records by normalized title and publication date. All weights refer to the ProQuest article versions used for fitting; public web versions may differ.</p>
+  </details>
+  <a class="model-download" href="articles.json?v=4" download="china_daily_review_topic_data.json">Download all 50 articles’ topic data (JSON) ↓</a>
   <div class="review-controls">
    <label for="topic-filter">Topic <select id="topic-filter" disabled><option value="">All topics</option></select></label>
    <p id="review-count" role="status" aria-live="polite"></p>
