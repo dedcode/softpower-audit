@@ -6,11 +6,9 @@
  <meta name="description" content="Review 25 provisional China Daily topics using two selected article references per topic, drawn from 2015–2025.">
  <title>China Daily topics · softpower-audit</title>
  <link rel="stylesheet" href="../style.css">
- <link rel="stylesheet" href="review.css?v=4">
- <link rel="stylesheet" href="topic-details.css?v=2">
+ <link rel="stylesheet" href="review.css?v=5">
  <script src="../config.js?v=20261129-reader" defer></script>
- <script src="topic-details.js?v=2" defer></script>
- <script src="portal-access.js?v=1" type="module"></script>
+ <script src="portal-access.js?v=2" type="module"></script>
 </head>
 <body>
  <header class="masthead">
@@ -37,18 +35,7 @@
   <div id="review-content" hidden>
   <p class="eyebrow">CHINA DAILY · 2015–2025</p>
   <h1>Topic review</h1>
-  <p class="review-intro">A topic is a probability distribution over words. Each article below shows the defining words and their probabilities for its leading topic. Use the article’s selector to inspect any of the 25 topics.</p>
-  <details class="model-explanation">
-   <summary>How to read the topic data</summary>
-   <p>A topic is a probability distribution over the model’s 30,000 words. The displayed word probabilities are P(word | topic): they describe that topic’s vocabulary and are shared across articles. We show its 20 most probable words and the remaining probability mass. Topic names are provisional interpretations added after inspecting these distributions and representative articles.</p>
-   <p>Each article also has a mixture of topics: P(topic | article). Those 25 weights sum to approximately 100%. They estimate modeled content, not confidence in a label. A word’s probability within a topic is different from that topic’s weight within an article.</p>
-   <p>Six public replacements were selected for topic fit and matched to unique modeled records by normalized title and publication date. Article weights refer to the ProQuest versions used for fitting; public web versions may differ. All 50 articles have public China Daily reading links.</p>
-  </details>
-  <a class="model-download" href="articles.json?v=5" download="china_daily_review_topic_data.json">Download article weights and topic-word probabilities (JSON) ↓</a>
-  <div class="review-controls">
-   <label for="topic-filter">Topic <select id="topic-filter" disabled><option value="">All topics</option></select></label>
-   <p id="review-count" role="status" aria-live="polite"></p>
-  </div>
+  <p id="review-count" class="review-intro"></p>
   <p id="status" role="status">Loading topics…</p>
   <button id="retry" class="secondary" hidden>Retry</button>
   <div id="topics"></div>

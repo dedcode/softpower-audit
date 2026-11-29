@@ -1,5 +1,5 @@
 .topic-review {
-  max-width: 1100px;
+  max-width: 860px;
   margin: 40px auto;
   padding: 0 28px 64px;
 }
@@ -10,79 +10,12 @@
 .portal-access input {width:100%;font-size:16px;}
 .portal-access form button {display:block;margin-top:16px;background:var(--teal);color:#fff;border-color:var(--teal);font-size:14px;padding:10px 18px;}
 #portal-message {font-size:13px;min-height:22px;}
-.review-intro {
-  max-width: 640px;
-  color: var(--muted);
-  margin-bottom: 28px;
-}
-.review-controls {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 24px;
-  padding-bottom: 24px;
-}
-.review-controls label {
-  display: grid;
-  gap: 7px;
-  font-size: 12px;
-  font-weight: 600;
-  max-width: 100%;
-}
-.review-controls select {
-  width: 400px;
-  max-width: 100%;
-}
-#review-count {
-  color: var(--muted);
-  font-size: 12px;
-  margin: 0 0 11px;
-  white-space: nowrap;
-}
-.topic-section {
-  padding: 24px 0 28px;
-  border-top: 1px solid var(--line);
-}
-.topic-section h2 {
-  font-size: 19px;
-  margin: 0 0 16px;
-}
-.topic-articles {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-.topic-articles article {
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: white;
-  padding: 20px;
-}
-.topic-articles time {
-  display: block;
-  margin-bottom: 9px;
-  font-size: 12px;
-  color: var(--muted);
-}
-.topic-articles h3 {
-  font-size: 17px;
-  line-height: 1.45;
-  margin: 0;
-}
-.topic-articles .source-link {
-  display: inline-block;
-  margin-top: 14px;
-  font-size: 12px;
-}
-.topic-articles .selection-note {
-  margin: 10px 0 0;
-  font-size: 12px;
-  color: var(--muted);
-}
-@media (max-width: 650px) {
-  .topic-review { margin: 28px auto; padding: 0 18px 40px; }
-  .review-controls { align-items: stretch; flex-direction: column; gap: 10px; }
-  .review-controls select { width: 100%; }
-  #review-count { margin: 0; }
-  .topic-articles { grid-template-columns: 1fr; }
+.review-intro {color:var(--muted);margin-bottom:28px;}
+.topic-section {padding:20px 0;border-top:1px solid var(--line);}
+.topic-section h2 {font-size:17px;margin:0 0 10px;}
+.topic-articles {margin:0;padding-left:20px;}
+.topic-articles li {padding:3px 0;}
+.topic-articles a {font-size:15px;}
+@media (max-width:650px) {
+  .topic-review {margin:28px auto;padding:0 18px 40px;}
 }

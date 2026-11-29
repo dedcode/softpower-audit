@@ -1,5 +1,5 @@
 import {createReviewSession} from '../review-session.js?v=1';
-import {startReview} from './review.js?v=6';
+import {startReview} from './review.js?v=7';
 
 const $ = id => document.getElementById(id);
 const access = $('portal-access');
