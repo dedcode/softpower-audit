@@ -90,7 +90,7 @@ async function loadProtectedArticle(article) {
   const container = $('protected-article');
   container.hidden = false;
   try {
-    const {mountProtectedArticle} = await import('./protected-reader.js?v=1');
+    const {mountProtectedArticle} = await import('./protected-reader.js?v=2');
     mountProtectedArticle(container, readerAddress, article);
   } catch {
     container.textContent = 'The full-text reader could not load. Please reload this page to try again.';

@@ -3,6 +3,13 @@
   margin: 40px auto;
   padding: 0 28px 64px;
 }
+.portal-access {max-width:460px;margin:60px auto;}
+.portal-access h1 {font-size:30px;line-height:1.25;}
+.portal-access p {color:var(--muted);}
+.portal-access label {display:block;font-size:14px;font-weight:600;margin:24px 0 8px;}
+.portal-access input {width:100%;font-size:16px;}
+.portal-access form button {display:block;margin-top:16px;background:var(--teal);color:#fff;border-color:var(--teal);font-size:14px;padding:10px 18px;}
+#portal-message {font-size:13px;min-height:22px;}
 .review-intro {
   max-width: 640px;
   color: var(--muted);

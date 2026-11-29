@@ -114,10 +114,10 @@ def deploy():
     (PRIVATE/'service.json').write_text(json.dumps(service,indent=2))
     url = service['status']['url']
     details = access_path.read_text()
-    details = '\n'.join(line for line in details.splitlines() if not line.startswith(('Reader URL:', 'Review pages:', 'Example article:')))
+    details = '\n'.join(line for line in details.splitlines() if not line.startswith(('Reader URL:', 'Review pages:', 'Example article:', 'Enter the project password')))
     access_path.write_text(details.rstrip() + '\n\nReview pages: https://djelleldifallah.com/softpower-audit/china-daily/\n'
                           'Example article: https://djelleldifallah.com/softpower-audit/article/?layer=china-daily&id=2859288390\n'
-                          'Enter the project password on the article page to unlock its full text there.\n')
+                          'Enter the project password once at the review portal, then open articles in the same tab.\n')
     access_path.chmod(0o600)
     print(json.dumps({'url':url, 'articles':50, 'access_file':str(access_path), 'bucket_public_access':'enforced-deny'}))
 

@@ -86,6 +86,9 @@ filter.onchange = () => {
   history.pushState(null, '', url);
   renderTopics();
 };
-window.addEventListener('popstate', applyURL);
+window.addEventListener('popstate', () => { if (catalog) applyURL(); });
 retry.onclick = load;
-load();
+export function startReview() {
+  if (catalog) applyURL();
+  else return load();
+}

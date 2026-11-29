@@ -1,7 +1,10 @@
 # Private China Daily project reader
 
 This isolated Cloud Run service supplies full text directly to the public GitHub
-Pages article view, without navigation away from that page. The inline reader
+Pages article view, without navigation away from that page. Reviewers sign in
+once at the China Daily portal, then follow article links in the same tab without
+entering the password again. Direct article links offer the same sign-in as a
+fallback. The inline reader
 uses an eight-hour, server-validated random bearer token in tab sessionStorage
 (never the password). It works without third-party cookies. CORS and sign-in
 origins are restricted to the project domains. Article text is inserted as text
