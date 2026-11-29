@@ -61,7 +61,9 @@ async function loadChinaDailyReference() {
   $('text').classList.add('reference-text');
   $('text').textContent = article.selection_method === 'topic_fit'
     ? 'Selected for topic fit and matched to a modeled article by normalized title and publication date. The weights below come from that saved model record.'
-    : 'Read the original China Daily article to review this provisional topic label.';
+    : window.AUDIT_CONFIG.reader
+      ? 'Unlock the full article below to review its provisional topic label.'
+      : 'Read the original China Daily article to review this provisional topic label.';
   const modelDetails = $('topic-model-details');
   const modelHeading = document.createElement('h2');
   modelHeading.textContent = 'Topics and their defining words';
@@ -79,6 +81,20 @@ async function loadChinaDailyReference() {
   modelDetails.hidden = false;
   // Keep the article and its public source link usable if the optional chart fails.
   void loadWordCalendar(catalog, article);
+  void loadProtectedArticle(article);
+}
+
+async function loadProtectedArticle(article) {
+  const readerAddress = safeURL(window.AUDIT_CONFIG.reader || '');
+  if (!readerAddress) return;
+  const container = $('protected-article');
+  container.hidden = false;
+  try {
+    const {mountProtectedArticle} = await import('./protected-reader.js?v=1');
+    mountProtectedArticle(container, readerAddress, article);
+  } catch {
+    container.textContent = 'The full-text reader could not load. Please reload this page to try again.';
+  }
 }
 
 async function loadWordCalendar(catalog, article) {

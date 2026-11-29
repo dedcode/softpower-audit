@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="robots" content="noindex,nofollow,noarchive"><title>China Daily · Project reader</title>
+ <link rel="stylesheet" href="/static/reader.css"><link rel="stylesheet" href="/static/model/word-calendar.css">
+ <script type="module" src="/static/reader.js"></script>
+</head>
+<body>
+ <header><a class="brand" href="/">China Daily <span>Project reader</span></a><button id="logout" hidden>Sign out</button></header>
+ <main>
+  <section id="signin" class="signin" hidden>
+   <p class="eyebrow">PRIVATE PROJECT REVIEW</p><h1>Read the 50 articles</h1>
+   <p>Enter the project password shared by your research team.</p>
+   <form id="login-form"><label for="password">Project password</label><input id="password" type="password" autocomplete="current-password" required maxlength="256"><button type="submit" class="primary">Sign in</button></form>
+   <p id="login-error" role="alert"></p>
+  </section>
+  <p id="status" role="status">Checking access…</p>
+  <div id="workspace" hidden>
+   <nav class="article-nav"><label for="article-select">Review article</label><select id="article-select"></select><div><button id="previous" aria-label="Previous article">Previous</button><span id="position"></span><button id="next" aria-label="Next article">Next</button></div></nav>
+   <article id="article" hidden>
+    <p id="topic" class="eyebrow"></p><h1 id="title"></h1><p id="metadata" class="metadata"></p>
+    <p class="source-links"><a id="source" target="_blank" rel="noopener noreferrer">Publisher article</a><a id="public-review" target="_blank" rel="noopener noreferrer">Public topic review</a></p>
+    <div id="article-text" class="article-text"></div>
+    <p id="copyright" class="copyright"></p>
+    <section id="article-word-calendar" class="article-word-calendar" aria-label="Article word probabilities"></section>
+   </article>
+  </div>
+ </main>
+</body>
+</html>
